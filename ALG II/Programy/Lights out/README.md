@@ -1,7 +1,7 @@
 # Lights Out Solver
 
-Řešitel hlavolamu 'Lights Out' pomocí lineární algebry nad tělesem Z2 (binární těleso).
+A solver for the 'Lights Out' puzzle using linear algebra over the field Z2 (the binary field).
 
-## Přístup
-- Reprezentuje mřížku hlavolamu jako soustavu lineárních rovnic.
-- Používá **Gaussovu eliminaci** nad GF(2) k nalezení vektoru řešení (která tlačítka stisknout).
+## Approach
+- Represents the puzzle grid as a system of linear equations.
+- Uses **Gaussian elimination** over GF(2) to find a solution vector (which buttons to press).

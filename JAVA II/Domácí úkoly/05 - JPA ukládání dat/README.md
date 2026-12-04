@@ -1,10 +1,10 @@
-# JPA ukládání dat
+# JPA Data Storage
 
-Domácí úkol převádí ukládání dat rytmické hry na JPA perzistenci.
+The homework converts the rhythm game's data storage to JPA persistence.
 
-## Funkce
+## Features
 
-- **Entita Score**: výsledky hry jsou uložené jako JPA záznamy.
-- **Persistence konfigurace**: `persistence.xml` nastavuje H2 databázi.
-- **EntityManager**: repository pracuje s databází přes JPA.
-- **Herní data**: zachovává mapy, skóre, obtížnosti a hudební resources.
+- **Score entity**: Game results are stored as JPA records.
+- **Persistence configuration**: `persistence.xml` configures the H2 database.
+- **EntityManager**: The repository works with the database through JPA.
+- **Game data**: Preserves maps, scores, difficulties, and music resources.

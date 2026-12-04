@@ -1,7 +1,7 @@
-﻿# Bankovní Systém - Dědičnost
+﻿# Banking System - Inheritance
 
-Rozšíření o specializované typy účtů pomocí dědičnosti.
+An extension with specialized account types through inheritance.
 
-## Koncepty
-- **Dědičnost**: Vytváření potomků třídy Account.
-- **Partner**: Přidání disponenta k účtu.
+## Concepts
+- **Inheritance**: Creating subclasses of Account.
+- **Partner**: Adding an authorized user to an account.

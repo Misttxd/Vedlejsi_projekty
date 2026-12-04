@@ -1,15 +1,15 @@
-# Server rytmické hry
+# Rhythm Game Server
 
-Spring Boot server pro semestrální rytmickou hru. Poskytuje REST API a jednoduchou webovou stránku nad daty hry.
+A Spring Boot server for the semester rhythm game. It provides a REST API and a simple web page over the game data.
 
-## Funkce
+## Features
 
-- **Hráči**: evidence hráčů přes `PlayerController`.
-- **Skladby a mapy**: entity pro skladby a beatmapy.
-- **Skóre**: ukládání výsledků a vazba na hráče i mapy.
-- **Thymeleaf**: základní domovská stránka s přehledem.
+- **Players**: Player management through `PlayerController`.
+- **Songs and maps**: Entities for songs and beatmaps.
+- **Scores**: Storing results and linking them to players and maps.
+- **Thymeleaf**: A basic home page with an overview.
 
-## Spuštění
+## Running
 
 ```powershell
 mvn spring-boot:run

@@ -1,40 +1,40 @@
 # Object Storage API (S3-like)
 
-Semestrální backendový projekt vytvořený v Pythonu pomocí frameworku FastAPI. Implementuje plně funkční rozhraní typu S3 pro správu bucketů a ukládání souborů.
+A semester backend project created in Python using the FastAPI framework. It implements a fully functional S3-style interface for managing buckets and storing files.
 
-## Popis
-Projekt je RESTful backend, který simuluje chování AWS S3 object storage. Umožňuje uživatelům zakládat kbelíky (buckety), nahrávat do nich soubory (objekty), spravovat jejich metadata a monitorovat objem přenesených a uložených dat pro účely billingu. Všechna metadata jsou uložena v relační databázi SQLite pomocí SQLAlchemy ORM a migrace jsou řízeny nástrojem Alembic.
+## Description
+The project is a RESTful backend that simulates AWS S3 object storage behavior. It allows users to create buckets, upload files (objects) to them, manage their metadata, and monitor the volume of transferred and stored data for billing purposes. All metadata is stored in a relational SQLite database using SQLAlchemy ORM, and migrations are managed by Alembic.
 
-## Přehled funkcí
-- **Správa bucketů**: Vytváření, výpis a mazání bucketů (kbelíků) s kontrolou unikátnosti názvu.
-- **Práce s objekty**: Nahrávání, stahování a mazání souborů.
-- **Soft Delete**: Logické mazání souborů s možností obnovení nebo permanentního smazání.
-- **Billing a limity**: Middleware pro počítání a omezování počtu požadavků a přenesených bajtů.
-- **Perzistence dat**: SQLAlchemy ORM s relační databází SQLite pro ukládání metadat.
-- **Databázové migrace**: Alembic migrační skripty pro řízení změn schématu.
+## Feature Overview
+- **Bucket management**: Creating, listing, and deleting buckets with name uniqueness checks.
+- **Object operations**: Uploading, downloading, and deleting files.
+- **Soft Delete**: Logical file deletion with the option to restore or permanently delete files.
+- **Billing and limits**: Middleware for counting and limiting the number of requests and transferred bytes.
+- **Data persistence**: SQLAlchemy ORM with a relational SQLite database for storing metadata.
+- **Database migrations**: Alembic migration scripts for managing schema changes.
 
-## Spuštění a instalace
+## Running and Installation
 
-Pro spuštění API je vyžadován **Python 3.9** (nebo novější).
+**Python 3.9** (or newer) is required to run the API.
 
-### 1. Příprava virtuálního prostředí:
+### 1. Preparing the virtual environment:
 ```bash
 python -m venv .venv
 source .venv/bin/activate  # Na Windows: .venv\Scripts\activate
 ```
 
-### 2. Instalace závislostí:
+### 2. Installing dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Aplikace databázových migrací (Alembic):
+### 3. Applying database migrations (Alembic):
 ```bash
 alembic upgrade head
 ```
 
-### 4. Spuštění vývojového serveru:
+### 4. Starting the development server:
 ```bash
 uvicorn main:app --reload
 ```
-Po spuštění je interaktivní dokumentace (Swagger UI) dostupná na adrese `http://127.0.0.1:8000/docs`.
+After startup, interactive documentation (Swagger UI) is available at `http://127.0.0.1:8000/docs`.

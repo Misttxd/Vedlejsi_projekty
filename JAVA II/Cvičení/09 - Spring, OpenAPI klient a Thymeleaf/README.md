@@ -1,16 +1,16 @@
-# Spring, OpenAPI klient a Thymeleaf
+# Spring, OpenAPI Client, and Thymeleaf
 
-Vícemodulové cvičení propojuje Spring Boot server, generovaný OpenAPI klient a JavaFX hru.
+A multi-module exercise connecting a Spring Boot server, a generated OpenAPI client, and a JavaFX game.
 
-## Obsah
+## Contents
 
-- **java2-lab09-spring**: REST API pro hráče a skóre, doplněné o Thymeleaf stránku.
-- **java2-lab09-gen-client**: klientský projekt pro komunikaci s REST API.
-- **java2-lab09-game**: desktopová hra napojená na server.
+- **java2-lab09-spring**: A REST API for players and scores, extended with a Thymeleaf page.
+- **java2-lab09-gen-client**: A client project for communicating with the REST API.
+- **java2-lab09-game**: A desktop game connected to the server.
 
-## Funkce
+## Features
 
-- **REST API**: endpointy pro hráče a skóre.
-- **OpenAPI klient**: příprava na generování klientského kódu.
-- **Thymeleaf**: webová tabulka výsledků.
-- **Propojení hry se serverem**: hra může načítat a ukládat data přes klienta.
+- **REST API**: Endpoints for players and scores.
+- **OpenAPI client**: Preparation for generating client code.
+- **Thymeleaf**: A web results table.
+- **Game-server integration**: The game can load and save data through the client.

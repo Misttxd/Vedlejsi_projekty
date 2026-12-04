@@ -1,12 +1,12 @@
-# Algoritmy II (ALG II)
+# Algorithms II (ALG II)
 
-Tento repozitář obsahuje pokročilejší implementace algoritmů a datových struktur probíraných předmětu ALG II v programovacím jazyce C++.
+This repository contains more advanced C++ implementations of algorithms and data structures covered in the ALG II course.
 
-## Obsah
-- **Projekt**: Soubory západajících do finálního projektu týkající se probíraných algoritmů.
-- **Programy**: Cvičení a domácí úkoly z probíhající výuky a přednášek, zahrnující různé datové struktury a algoritmy.
+## Contents
+- **Project**: Files belonging to the final project related to the algorithms covered.
+- **Programs**: Exercises and homework from classes and lectures, covering various data structures and algorithms.
 
-Mezi probíraná témata zde tvořena patří:
-- **Datové struktury:** AVL stromy, Binární halda (Heap).
-- **Grafové algoritmy:** Kruskalův algoritmus (MST), Žárliví manželé (BFS), Analýza závislostí (DFS).
-- **Ostatní:** Radix sort, Sběr mincí (Dynamické programování), Lights Out (Lineární algebra), Simplex, Binární vyhledávání.
+The topics covered here include:
+- **Data structures:** AVL trees, Binary heap (Heap).
+- **Graph algorithms:** Kruskal's algorithm (MST), Jealous Husbands (BFS), Dependency analysis (DFS).
+- **Other:** Radix sort, Coin collecting (Dynamic programming), Lights Out (Linear algebra), Simplex, Binary search.

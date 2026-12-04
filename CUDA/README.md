@@ -1,9 +1,9 @@
-# Projekty a materiály CUDA
+# CUDA Projects and Materials
 
-Tento adresář obsahuje různé projekty a materiály související s programováním v CUDA. Každý podadresář představuje samostatný projekt s vlastní dokumentací.
+This directory contains various projects and materials related to CUDA programming. Each subdirectory represents a separate project with its own documentation.
 
-## Projekty
+## Projects
 
-*   **CUDA 1: Redukce barev obrazu**
-*   **CUDA 2: Skládání a překrývání obrázků**
-*   **CUDA 3: Jednoduchá animace**
+*   **CUDA 1: Image Color Reduction**
+*   **CUDA 2: Combining and Overlaying Images**
+*   **CUDA 3: Simple Animation**

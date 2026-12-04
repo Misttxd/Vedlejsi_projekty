@@ -1,9 +1,9 @@
-# Simplex / Simpliciální Komplex
+# Simplex / Simplicial Complex
 
-Program pro zpracování simpliciálních komplexů.
+A program for processing simplicial complexes.
 
-## Funkce
-- Načítá simplexy ze vstupu.
-- Identifikuje **Vrcholy, Hrany, Trojúhelníky a Čtyřstěny**.
-- Počítá **Eulerovu charakteristiku** ($\chi = k_0 - k_1 + k_2 - k_3$).
-- Identifikuje hranici komplexu.
+## Features
+- Reads simplices from input.
+- Identifies **Vertices, Edges, Triangles, and Tetrahedra**.
+- Calculates the **Euler characteristic** ($\chi = k_0 - k_1 + k_2 - k_3$).
+- Identifies the boundary of the complex.

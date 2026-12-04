@@ -1,10 +1,10 @@
-# Hibernate, entity a Criteria API
+# Hibernate, Entities, and Criteria API
 
-Cvičení je zaměřené na JPA entity, vazby mezi nimi a dotazování přes Criteria API.
+The exercise focuses on JPA entities, their relationships, and querying through the Criteria API.
 
-## Funkce
+## Features
 
-- **Entity model**: hráči, hry a skóre jsou připravené jako JPA entity.
-- **Dědičnost her**: model obsahuje specializace herních tříd.
-- **Hibernate processor**: projekt pracuje s generovanými metamodel třídami.
-- **Criteria API**: repository je určené pro filtrované dotazy nad skóre a hrami.
+- **Entity model**: Players, games, and scores are prepared as JPA entities.
+- **Game inheritance**: The model includes specialized game classes.
+- **Hibernate processor**: The project works with generated metamodel classes.
+- **Criteria API**: The repository is intended for filtered queries over scores and games.

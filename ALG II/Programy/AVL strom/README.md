@@ -1,12 +1,12 @@
-# AVL Strom
+# AVL Tree
 
-Implementace AVL stromu (samovyvažující se binární vyhledávací strom) v C++.
+An implementation of an AVL tree (a self-balancing binary search tree) in C++.
 
-## Funkce
-- **Vkládání**: Automaticky vyvažuje strom po přidání uzlu.
-- **Mazání**: Odstraní uzly a znovu vyváží strom.
-- **Průchody**: Podporuje Preorder, Inorder, Postorder a Level-order výpis.
-- **Rotace**: Implementuje levé a pravé rotace pro vyvažování.
+## Features
+- **Insertion**: Automatically balances the tree after adding a node.
+- **Deletion**: Removes nodes and rebalances the tree.
+- **Traversals**: Supports Preorder, Inorder, Postorder, and Level-order output.
+- **Rotations**: Implements left and right rotations for balancing.
 
-## Použití
-Program čte sekvence pro konstrukci a mazání ze souborů předaných jako argumenty.
+## Usage
+The program reads construction and deletion sequences from files passed as arguments.

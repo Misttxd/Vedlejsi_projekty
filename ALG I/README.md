@@ -1,18 +1,18 @@
-# Projekt: Slévání Seřazených Seznamů
+# Project: Merging Sorted Lists
 
-Tento projekt v C++ implementuje algoritmus pro slévání `k` seřazených seznamů čísel do jednoho výsledného seřazeného seznamu. Program je navržen pro efektivní zpracování velkého počtu vstupních souborů.
+This C++ project implements an algorithm for merging `k` sorted lists of numbers into a single sorted output list. The program is designed to efficiently process a large number of input files.
 
-## Popis Algoritmu
+## Algorithm Description
 
-Program využívá metodu opakovaného hledání minima. V každém kroku iteruje přes všechny vstupní seznamy, najde nejmenší aktuálně dostupný prvek a zapíše ho do výstupního souboru. Tento proces se opakuje, dokud nejsou všechny vstupní seznamy zcela zpracovány.
+The program repeatedly searches for the minimum. At each step, it iterates over all input lists, finds the smallest currently available element, and writes it to the output file. This process repeats until all input lists have been fully processed.
 
-## Struktura Projektu
+## Project Structure
 
--   `Projekt_main.cpp`: Hlavní soubor, který zpracovává argumenty příkazové řádky, načítá data ze souborů a řídí celý proces.
--   `Slevani.cpp`: Obsahuje logiku samotného slévacího algoritmu.
--   `Seznam.h`: Definuje jednoduchou třídu `Seznam` pro uchování dat a aktuálního stavu každého vstupního seznamu.
--   `generate_data.py`: Python skript pro vygenerování sady testovacích dat.
+-   `Projekt_main.cpp`: The main file, which processes command-line arguments, loads data from files, and controls the entire process.
+-   `Slevani.cpp`: Contains the logic of the merging algorithm itself.
+-   `Seznam.h`: Defines a simple `Seznam` class for storing the data and current state of each input list.
+-   `generate_data.py`: A Python script for generating a set of test data.
 
-## Použití
-Tento projekt slouží jako akademické cvičení pro pochopení a implementaci algoritmů slévání seřazených seznamů. Obsahuje pomocný Python skript pro generování dat a C++ zdrojové soubory.
+## Usage
+This project serves as an academic exercise in understanding and implementing algorithms for merging sorted lists. It includes a helper Python script for data generation and C++ source files.
 

@@ -1,23 +1,23 @@
-# Projekt FPR: Operace s bludištěm
+# FPR Project: Maze Operations
 
-Tento projekt obsahuje kolekci funkcí pro manipulaci s textovými bludišti v Haskellu.
+This project contains a collection of functions for manipulating text mazes in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `vytiskniBludiste`: Vytiskne textové bludiště na konzoli.
-*   `nadSebou`: Spojí dvě bludiště vertikálně (jedno nad druhé).
-*   `vedleSebe`: Spojí dvě bludiště horizontálně (jedno vedle druhého).
-*   `otocVpravo`: Otočí bludiště o 90 stupňů ve směru hodinových ručiček.
-*   `otocVlevo`: Otočí bludiště o 90 stupňů proti směru hodinových ručiček.
-*   `slouceniBludistVedleSebe`: Spojí dvě bludiště horizontálně (jiná implementace).
-*   `ziskejZnakZBludiste`: Získá znak na zadaných souřadnicích v bludišti.
-*   `vlozDoBludiste`: Vloží znaky na zadané souřadnice v bludišti.
-*   `ziskejCastBludiste`: Získá obdélníkovou část bludiště.
+*   `vytiskniBludiste`: Prints a text maze to the console.
+*   `nadSebou`: Joins two mazes vertically (one above the other).
+*   `vedleSebe`: Joins two mazes horizontally (side by side).
+*   `otocVpravo`: Rotates a maze 90 degrees clockwise.
+*   `otocVlevo`: Rotates a maze 90 degrees counterclockwise.
+*   `slouceniBludistVedleSebe`: Joins two mazes horizontally (another implementation).
+*   `ziskejZnakZBludiste`: Gets the character at specified coordinates in a maze.
+*   `vlozDoBludiste`: Inserts characters at specified coordinates in a maze.
+*   `ziskejCastBludiste`: Gets a rectangular section of a maze.
 
-## Soubory
+## Files
 
-*   `OperaceSBludistem.hs`: Zdrojový kód všech funkcí a definice datového typu `Bludiste`.
+*   `OperaceSBludistem.hs`: Source code for all functions and the definition of the `Bludiste` data type.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují nástroje pro vytváření, manipulaci a analýzu textových bludišť.
+These functions provide tools for creating, manipulating, and analyzing text mazes.

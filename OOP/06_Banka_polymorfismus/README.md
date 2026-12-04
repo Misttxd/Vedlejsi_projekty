@@ -1,7 +1,7 @@
-﻿# Bankovní Systém - Polymorfismus
+﻿# Banking System - Polymorphism
 
-Využití polymorfismu pro práci s různými typy účtů přes společného předka.
+Using polymorphism to work with different account types through a common base class.
 
-## Koncepty
-- **Virtuální metody**: Přepisování metod v potomcích.
-- **Polymorfismus**: Volání správné metody podle typu objektu za běhu.
+## Concepts
+- **Virtual methods**: Overriding methods in subclasses.
+- **Polymorphism**: Calling the correct method based on the object type at runtime.

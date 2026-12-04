@@ -1,8 +1,8 @@
-# BMI kalkulačka
+# BMI Calculator
 
-Tato aplikace slouží jako jednoduchá BMI kalkulačka s možností ukládání historie výpočtů.
+This application serves as a simple BMI calculator with the ability to save calculation history.
 
-## Popis funkčnosti
-- **Výpočet BMI**: Umožňuje zadat jméno, věk, pohlaví, výšku a váhu.
-- **Hodnocení**: Na základě vypočtené hodnoty aplikace zobrazí výsledek v přehledném modálním okně (např. nadváha, normální váha, obezita).
-- **Historie záznamů**: Záznamy se ukládají lokálně do paměti a uživatel k nim má přístup v záložce Historie, odkud je lze i odstranit.
+## Functionality Description
+- **BMI calculation**: Allows the entry of a name, age, gender, height, and weight.
+- **Assessment**: Based on the calculated value, the application displays the result in a clear modal window (e.g. overweight, normal weight, obesity).
+- **Record history**: Records are stored locally in memory and are accessible to the user in the History tab, where they can also be deleted.

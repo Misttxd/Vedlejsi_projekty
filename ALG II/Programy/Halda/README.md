@@ -1,9 +1,9 @@
-# Binární Halda (Heap)
+# Binary Heap (Heap)
 
-Implementace binární Max-Haldy v C++.
+An implementation of a binary Max-Heap in C++.
 
-## Funkce
-- **Insert**: Přidává prvky při zachování vlastnosti haldy.
-- **GetMax**: Extrahuje maximální prvek (kořen).
-- **Heapify**: Zajišťuje zachování vlastnosti haldy.
-- **MakeHeap**: Vytvoří haldu z libovolného vektoru.
+## Features
+- **Insert**: Adds elements while maintaining the heap property.
+- **GetMax**: Extracts the maximum element (the root).
+- **Heapify**: Ensures that the heap property is maintained.
+- **MakeHeap**: Creates a heap from an arbitrary vector.

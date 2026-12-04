@@ -1,41 +1,41 @@
-# Projekt MCU: LED 2 - Pokročilé animace LED diod
+# MCU Project: LED 2 - Advanced LED Animations
 
-Tento adresář obsahuje dva nezávislé projekty (`KNIGHT RIDER.cpp` a `ZELEZNICE.cpp`), které demonstrují pokročilé animace a ovládání LED diod na vývojové desce MCXN-KIT.
+This directory contains two independent projects (`KNIGHT RIDER.cpp` and `ZELEZNICE.cpp`) demonstrating advanced LED animations and control on the MCXN-KIT development board.
 
-## Projekt 1: `KNIGHT RIDER.cpp` (Efekt Knight Rider)
+## Project 1: `KNIGHT RIDER.cpp` (Knight Rider Effect)
 
-Tento projekt implementuje animaci LED diod ve stylu "Knight Rider", kde se sekvence LED diod rozsvěcuje a poté se vrací zpět, čímž vytváří plynulý efekt. Zahrnuje také ovládání rychlosti a jasu a funkci pro rozšíření "světelné lišty" na dvě LED diody.
+This project implements a "Knight Rider"-style LED animation in which a sequence of LEDs lights up and then reverses direction, creating a smooth effect. It also includes speed and brightness control and a function for expanding the "light bar" to two LEDs.
 
-### Funkcionalita
+### Functionality
 
-*   **Ovládání pole LED**: Ovládá pole 8 LED diod.
-*   **Efekt Knight Rider**: Funkce `posun()` vytváří klasický plynulý LED vzor.
-*   **Ovládání rychlosti (BUT1)**: Stisknutím `BUT1` se snižuje proměnná `rychlost`, což zrychluje animaci.
-*   **Ovládání jasu (BUT2 - podobné PWM)**: Stisknutím `BUT2` se snižuje proměnná `brightness`, která ovlivňuje střídu jednoduchého PWM implementovaného ve funkci `PWM()`, čímž se LED diody zdají být tlumenější.
-*   **Ovládání počtu LED (BUT3)**: Stisknutím `BUT3` se přepíná mezi jednou LED diodou a "světelnou lištou" ze dvou LED diod pro plynulý efekt.
-*   **Časovače (Tickers)**: Využívá objekty `Ticker` pro správu animace, PWM a kontrolu tlačítek.
+*   **LED array control**: Controls an array of 8 LEDs.
+*   **Knight Rider effect**: The `posun()` function creates the classic sweeping LED pattern.
+*   **Speed control (BUT1)**: Pressing `BUT1` decreases the variable `rychlost`, speeding up the animation.
+*   **Brightness control (BUT2 - PWM-like)**: Pressing `BUT2` decreases the variable `brightness`, which affects the duty cycle of the simple PWM implemented in the `PWM()` function, making the LEDs appear dimmer.
+*   **LED count control (BUT3)**: Pressing `BUT3` switches between a single LED and a two-LED "light bar" for the sweeping effect.
+*   **Timers (Tickers)**: Uses `Ticker` objects to manage animation, PWM, and button checks.
 
-## Projekt 2: `ZELEZNICE.cpp` (Simulace železničního přejezdu)
+## Project 2: `ZELEZNICE.cpp` (Railway Crossing Simulation)
 
-Tento projekt simuluje systém závor železničního přejezdu pomocí LED diod. Má dva hlavní programy, které lze přepínat tlačítky, ovládající různé sady LED diod pro znázornění závor a výstražných světel.
+This project simulates a railway crossing barrier system using LEDs. It has two main programs that can be switched using buttons, controlling different sets of LEDs to represent barriers and warning lights.
 
-### Funkcionalita
+### Functionality
 
-*   **Ovládání LED**: Ovládá pole 8 hlavních LED diod a matici 3x3 RGB LED diod.
-*   **Výběr programu (BUT1, BUT2)**: `BUT1` vybírá "Program 1" (zavírání závor) a `BUT2` vybírá "Program 2" (otevírání závor).
-*   **`Zavory()` (Závory)**:
-    *   **Program 1**: LED diody z obou konců se rozsvěcují směrem ke středu, simulující zavírání závor.
-    *   **Program 2**: LED diody od středu se vypínají směrem ven, simulující otevírání závor.
-*   **`Blikani_STOP()` (Blikání STOP)**: V Programu 1 blikají specifické RGB LED diody (pravděpodobně červená výstražná světla) na koncích.
-*   **`Blikani_GO()` (Blikání GO)**: V Programu 2 blikají jiné RGB LED diody (pravděpodobně zelená světla) uprostřed.
-*   **Časovače (Tickers)**: Využívá objekty `Ticker` pro správu animace a časování efektů závor a blikání.
+*   **LED control**: Controls an array of 8 main LEDs and a 3x3 RGB LED matrix.
+*   **Program selection (BUT1, BUT2)**: `BUT1` selects "Program 1" (closing barriers), and `BUT2` selects "Program 2" (opening barriers).
+*   **`Zavory()` (Barriers)**:
+    *   **Program 1**: LEDs from both ends light up toward the center, simulating closing barriers.
+    *   **Program 2**: LEDs turn off from the center outward, simulating opening barriers.
+*   **`Blikani_STOP()` (STOP Flashing)**: In Program 1, specific RGB LEDs (probably red warning lights) at the ends flash.
+*   **`Blikani_GO()` (GO Flashing)**: In Program 2, other RGB LEDs (probably green lights) in the center flash.
+*   **Timers (Tickers)**: Uses `Ticker` objects to manage the animation and timing of barrier and flashing effects.
 
-## Soubory
+## Files
 
-*   `KNIGHT RIDER.cpp`: Zdrojový soubor pro efekt Knight Rider.
-*   `ZELEZNICE.cpp`: Zdrojový soubor pro simulaci železničního přejezdu.
-*   Další soubory (např. `mcxn-kit.h`) jsou externí knihovny pro práci s deskou MCXN-KIT.
+*   `KNIGHT RIDER.cpp`: The source file for the Knight Rider effect.
+*   `ZELEZNICE.cpp`: The source file for the railway crossing simulation.
+*   Other files (e.g. `mcxn-kit.h`) are external libraries for working with the MCXN-KIT board.
 
-## Použití
+## Usage
 
-Projekty jsou určeny pro vývojovou desku MCXN-KIT. Po nahrání příslušného firmwaru na desku budou programy reagovat na stisknutí tlačítek a ovládat LED diody.
+The projects are intended for the MCXN-KIT development board. After the appropriate firmware is uploaded to the board, the programs respond to button presses and control the LEDs.

@@ -1,9 +1,9 @@
-﻿# Spojový Seznam (Linked List)
+﻿# Linked List (Linked List)
 
-Implementace jednoduchého jednosměrně vázaného seznamu v C++.
+An implementation of a simple singly linked list in C++.
 
-## Koncepty
-- Třídy a objekty
-- Ukazatele (pointers)
-- Dynamická alokace paměti (
+## Concepts
+- Classes and objects
+- Pointers (pointers)
+- Dynamic memory allocation (
 ew, delete)

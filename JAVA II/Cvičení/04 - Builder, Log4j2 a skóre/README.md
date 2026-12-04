@@ -1,10 +1,10 @@
-# Builder, Log4j2 a skóre
+# Builder, Log4j2, and Scores
 
-Cvičení rozšiřuje JavaFX hru s UFO o návrhový vzor Builder, logování a práci se skóre.
+The exercise extends a JavaFX UFO game with the Builder design pattern, logging, and score handling.
 
-## Funkce
+## Features
 
-- **Builder pro nastavení**: třída `Setting` vytváří konfiguraci hry přes builder a předpřipravený hardcore režim.
-- **Log4j2**: aplikace loguje do konzole i souboru s rotací logů.
-- **Skóre**: repository ukládá a načítá skóre, včetně tříd `Score` a `ScoreException`.
-- **Herní logika**: zachovává původní JavaFX hru s dělem, střelami a UFO entitami.
+- **Settings builder**: The `Setting` class creates game configuration through a builder and a predefined hardcore mode.
+- **Log4j2**: The application logs to the console and to a file with log rotation.
+- **Scores**: The repository saves and loads scores, including the `Score` and `ScoreException` classes.
+- **Game logic**: Preserves the original JavaFX game with a cannon, projectiles, and UFO entities.

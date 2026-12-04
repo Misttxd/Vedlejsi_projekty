@@ -1,45 +1,45 @@
 # Task Manager (Qt)
 
-Desktopová aplikace pro správu úkolů vytvořená v C++ a Qt Widgets. Projekt převádí koncept správce úkolů do nativního Qt rozhraní.
+A desktop task management application created in C++ and Qt Widgets. The project brings the task manager concept to a native Qt interface.
 
-## Popis funkčnosti
-- Zobrazuje hlavní okno se záhlavím, postranním panelem a seznamem úkolů.
-- Umožňuje přidávat nové úkoly přes samostatný dialog.
-- Podporuje filtry **Všechny úkoly**, **Dnes** a **Důležité**.
-- Úkoly jsou reprezentované vlastní komponentou `TaskCard`.
-- Obsahuje dialog nastavení a přepínání motivu.
-- Pracuje s datem splnění a kategorií úkolu.
+## Functionality Description
+- Displays a main window with a header, sidebar, and task list.
+- Allows new tasks to be added through a separate dialog.
+- Supports the **All Tasks**, **Today**, and **Important** filters.
+- Tasks are represented by a custom `TaskCard` component.
+- Includes a settings dialog and theme switching.
+- Works with task completion dates and categories.
 
-## Technologie
+## Technologies
 - C++17
 - Qt Widgets
 - qmake
 
-## Soubory
-- **main.cpp**: Vstupní bod aplikace.
-- **mainwindow.\***: Hlavní okno a logika filtrování úkolů.
-- **taskdialog.***: Dialog pro vytvoření nového úkolu.
-- **settingsdialog.***: Dialog nastavení.
-- **taskcard.***: Komponenta pro zobrazení jednoho úkolu.
-- **task.h**: Datová struktura úkolu.
+## Files
+- **main.cpp**: The application entry point.
+- **mainwindow.\***: The main window and task filtering logic.
+- **taskdialog.***: A dialog for creating a new task.
+- **settingsdialog.***: The settings dialog.
+- **taskcard.***: A component for displaying a single task.
+- **task.h**: The task data structure.
 
-## Sestavení a spuštění
+## Building and Running
 
-Pro spuštění aplikace je vyžadován nainstalovaný framework **Qt 5** (nebo **Qt 6**) s nástrojem **qmake**.
+The **Qt 5** (or **Qt 6**) framework with the **qmake** tool must be installed to run the application.
 
-### Sestavení z příkazové řádky:
-1. Vygenerujte Makefile pomocí qmake:
+### Building from the command line:
+1. Generate a Makefile using qmake:
    ```bash
    qmake PROJECT.pro
    ```
-2. Spusťte sestavení (na Windows přes `nmake` nebo `mingw32-make`, na Linuxu `make`):
+2. Run the build (using `nmake` or `mingw32-make` on Windows, `make` on Linux):
    ```bash
    make
    ```
-3. Spusťte výsledný spustitelný soubor:
+3. Run the resulting executable:
    ```bash
    ./PROJECT
    ```
 
-Aplikaci lze také jednoduše otevřít a spustit v integrovaném vývojovém prostředí **Qt Creator** otevřením souboru `PROJECT.pro`.
+The application can also be easily opened and run in the **Qt Creator** integrated development environment by opening `PROJECT.pro`.
 

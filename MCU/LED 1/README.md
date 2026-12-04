@@ -1,25 +1,25 @@
-# Projekt MCU: LED 1 - Ovládání LED diod
+# MCU Project: LED 1 - LED Control
 
-Tento projekt demonstruje různé způsoby ovládání LED diod na vývojové desce MCXN-KIT pomocí tlačítek a časovačů (Tickers).
+This project demonstrates various ways to control LEDs on the MCXN-KIT development board using buttons and timers (Tickers).
 
-## Funkcionalita
+## Functionality
 
-Program ovládá pole 11 LED diod a reaguje na stisknutí tlačítek pro různé světelné efekty.
+The program controls an array of 11 LEDs and responds to button presses with various lighting effects.
 
-*   **Ovládání LED**: Řídí pole 11 LED diod připojených k různým pinům.
-*   **Vstup z tlačítek**: Čte vstup ze čtyř digitálních tlačítek (BUT1, BUT2, BUT3, BUT4).
-*   **Časované události (Tickers)**: Využívá objekty `Ticker` pro plánování funkcí pro periodické spouštění, což umožňuje animace a časované operace.
-*   **Funkce CV1 (Tlačítko 1)**: Po stisknutí a uvolnění tlačítka `BUT1` se postupně rozsvěcují jednotlivé LED diody v sekvenci.
-*   **Funkce CV2 (Tlačítko 2)**: Pokud je tlačítko `BUT2` drženo, aktuálně vybraná LED dioda (z CV1) bliká. Rychlost blikání je řízena čítačem.
-*   **Funkce CV3 (Tlačítko 3 - podobné PWM)**: Pokud je tlačítko `BUT3` drženo, implementuje jednoduchý efekt podobný PWM na aktuálně vybrané LED diodě. Jas (nebo doba svícení) LED diody je řízena proměnnou `seconds_counter`, která se zvyšuje každou sekundu.
-*   **`LED_ON_WHEN_END()`**: Pokud nejsou stisknuta tlačítka `BUT2` a `BUT3`, aktuálně vybraná LED dioda svítí.
-*   **`seconds_inc()`**: Zvyšuje `seconds_counter` každou sekundu, používá se ve funkci `CV3`.
+*   **LED control**: Controls an array of 11 LEDs connected to various pins.
+*   **Button input**: Reads input from four digital buttons (BUT1, BUT2, BUT3, BUT4).
+*   **Timed events (Tickers)**: Uses `Ticker` objects to schedule functions to run periodically, enabling animations and timed operations.
+*   **CV1 function (Button 1)**: After the `BUT1` button is pressed and released, individual LEDs light up sequentially.
+*   **CV2 function (Button 2)**: While the `BUT2` button is held, the currently selected LED (from CV1) blinks. The blinking speed is controlled by a counter.
+*   **CV3 function (Button 3 - PWM-like)**: While the `BUT3` button is held, it implements a simple PWM-like effect on the currently selected LED. The LED brightness (or on-time) is controlled by the variable `seconds_counter`, which increases every second.
+*   **`LED_ON_WHEN_END()`**: If buttons `BUT2` and `BUT3` are not pressed, the currently selected LED stays on.
+*   **`seconds_inc()`**: Increments `seconds_counter` every second; used in the `CV3` function.
 
-## Soubory
+## Files
 
-*   `LED1.cpp`: Hlavní zdrojový soubor obsahující logiku programu.
-*   Další soubory (např. `mcxn-kit.h`) jsou externí knihovny pro práci s deskou MCXN-KIT.
+*   `LED1.cpp`: The main source file containing the program logic.
+*   Other files (e.g. `mcxn-kit.h`) are external libraries for working with the MCXN-KIT board.
 
-## Použití
+## Usage
 
-Projekt je určen pro vývojovou desku MCXN-KIT. Po nahrání firmwaru na desku bude program reagovat na stisknutí tlačítek a ovládat LED diody.
+The project is intended for the MCXN-KIT development board. After the firmware is uploaded to the board, the program responds to button presses and controls the LEDs.

@@ -1,18 +1,18 @@
-# Semestrální projekt - Rytmická hra
+# Semester Project - Rhythm Game
 
-Semestrální projekt tvoří JavaFX rytmická hra doplněná o Spring Boot server. Hra pracuje s padajícími notami, obtížnostmi, skóre, combo systémem a komunikací se serverovou částí.
+The semester project consists of a JavaFX rhythm game extended with a Spring Boot server. The game features falling notes, difficulty levels, scores, a combo system, and communication with the server component.
 
-## Funkce
+## Features
 
-- **JavaFX hra**: herní okno, menu, nastavení, vícejazyčné texty a grafické efekty zásahů.
-- **Herní mechaniky**: různé obtížnosti, dlouhé noty, release noty, combo násobič a overdrive.
-- **Hudební mapy**: mapy jsou uložené v resources společně s hudebními soubory a popisem skladeb.
-- **REST klient**: desktopová aplikace obsahuje klienta pro komunikaci se serverem.
-- **Spring server**: samostatná serverová část spravuje hráče, skladby, mapy a skóre.
+- **JavaFX game**: A game window, menu, settings, multilingual text, and graphical hit effects.
+- **Game mechanics**: Various difficulty levels, long notes, release notes, a combo multiplier, and overdrive.
+- **Music maps**: Maps are stored in resources together with music files and song descriptions.
+- **REST client**: The desktop application includes a client for communicating with the server.
+- **Spring server**: A separate server component manages players, songs, maps, and scores.
 
-## Spuštění
+## Running
 
-Serverová část:
+Server component:
 
 ```powershell
 cd server

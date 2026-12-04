@@ -1,10 +1,10 @@
-# Komunikace klient-server
+# Client-Server Communication
 
-Cvičení rozšiřuje JavaFX hru o socketovou komunikaci mezi hlavní instancí hry a pozorovateli.
+The exercise extends a JavaFX game with socket communication between the main game instance and spectators.
 
-## Funkce
+## Features
 
-- **Server hry**: hlavní instance odesílá stav světa přes socket.
-- **Spectator režim**: další instance mohou zobrazovat stav hry bez vlastní simulace.
-- **Serializace entit**: přenositelné třídy jsou připravené pro `Serializable`.
-- **Bezpečnější kolekce**: práce s entitami bere v úvahu souběh vláken.
+- **Game server**: The main instance sends the world state through a socket.
+- **Spectator mode**: Additional instances can display the game state without running their own simulation.
+- **Entity serialization**: Transferable classes are prepared for `Serializable`.
+- **Safer collections**: Entity handling takes thread concurrency into account.

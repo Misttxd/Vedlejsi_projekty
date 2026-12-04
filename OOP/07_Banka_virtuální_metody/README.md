@@ -1,6 +1,6 @@
-﻿# Bankovní Systém - Virtuální Destruktory
+﻿# Banking System - Virtual Destructors
 
-Správná správa paměti v polymorfním prostředí.
+Correct memory management in a polymorphic environment.
 
-## Koncepty
-- **Virtuální destruktor**: Zajištění správného smazání odvozených objektů přes ukazatel na bázovou třídu.
+## Concepts
+- **Virtual destructor**: Ensuring correct deletion of derived objects through a pointer to the base class.

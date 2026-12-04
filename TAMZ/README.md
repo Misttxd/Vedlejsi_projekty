@@ -1,11 +1,11 @@
-# Technologie a Aplikace Mobilních Zařízení (TAMZ)
+# Mobile Device Technologies and Applications (TAMZ)
 
-Tato složka obsahuje menší webové a mobilní projekty vytvořené v rámci předmětu TAMZ. Projekty ukazují práci s Ionic komponentami, lokálním úložištěm, HTTP požadavky, mapou v Reactu a jednoduchou 2D hrou ve Phaseru.
+This folder contains smaller web and mobile projects created as part of the TAMZ course. The projects demonstrate working with Ionic components, local storage, HTTP requests, a map in React, and a simple 2D game in Phaser.
 
-## Obsah:
-- [Semestrální termíny](./Semestrální%20termíny/README.md) - Aplikace pro sledování důležitých termínů v semestru.
-- [Lokální paměť](./Lokální%20paměť/README.md) - Jednoduchý seznam záznamů ukládaný do lokální paměti prohlížeče.
-- [BMI kalkulačka](./BMI%20kalkulačka/README.md) - Kalkulačka BMI s historií výpočtů.
-- [HTTP API aplikace](./HTTP%20API%20aplikace/README.md) - Ukázka GET/POST požadavků a práce s tokenem.
-- [Mapa a lokace](./Mapa%20a%20lokace/README.md) - Ionic React aplikace s vyhledáváním míst a zobrazením markerů na mapě.
-- [Phaser hra](./Phaser%20hra/README.md) - 2D arkádová hra ve Phaser 3 s tilemapou, skórováním a PWA podporou.
+## Contents:
+- [Semester Dates](./Semestrální%20termíny/README.md) - An application for tracking important dates during the semester.
+- [Local Storage](./Lokální%20paměť/README.md) - A simple list of records saved in the browser's local storage.
+- [BMI Calculator](./BMI%20kalkulačka/README.md) - A BMI calculator with calculation history.
+- [HTTP API Application](./HTTP%20API%20aplikace/README.md) - A demonstration of GET/POST requests and token handling.
+- [Map and Location](./Mapa%20a%20lokace/README.md) - An Ionic React application with place search and map marker display.
+- [Phaser Game](./Phaser%20hra/README.md) - A 2D arcade game in Phaser 3 with a tilemap, scoring, and PWA support.

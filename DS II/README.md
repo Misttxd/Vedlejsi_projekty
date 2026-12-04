@@ -1,21 +1,21 @@
 # DS II
 
-Tato složka je uklizená verze materiálů k předmětu Databázové systémy II.
+This folder is a cleaned-up version of the materials for the Database Systems II course.
 
-## Rychlá orientace
+## Quick Navigation
 
-- [Cvičení](./cviceni/README.md): sjednocené SQL/PLSQL materiály od cv01 do cv05.
-- [Tréninkové scénáře](./treninkove-scenare/README.md): tematické procvičování na test.
+- [Exercises](./cviceni/README.md): consolidated SQL/PLSQL materials from cv01 to cv05.
+- [Practice scenarios](./treninkove-scenare/README.md): topic-based test preparation.
 
-## Cvičení
+## Exercises
 
-- cv01_sql_dotazy.sql - SQL dotazy a analytické úlohy.
-- cv02_plsql_zaklady.sql - PL/SQL bloky, proměnné, výjimky, DML.
-- cv03_procedury_funkce_triggery.sql - procedury, funkce, triggery.
-- cv04_kurzory_a_pokrocile_ulohy.sql - kurzory a pokročilejší logika.
-- cv05_odmeny_a_priprava.sql - odměny, přepočty a reporty.
+- cv01_sql_dotazy.sql - SQL queries and analytical tasks.
+- cv02_plsql_zaklady.sql - PL/SQL blocks, variables, exceptions, DML.
+- cv03_procedury_funkce_triggery.sql - procedures, functions, triggers.
+- cv04_kurzory_a_pokrocile_ulohy.sql - cursors and more advanced logic.
+- cv05_odmeny_a_priprava.sql - rewards, recalculations, and reports.
 
-## Tréninkové scénáře
+## Practice Scenarios
 
 - sprava-vazeb-a-xml-export
 - vkladani-clanku-a-json-export

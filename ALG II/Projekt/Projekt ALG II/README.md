@@ -1,12 +1,12 @@
-# Analýza Závislostí Zdrojových Kódů
+# Source Code Dependency Analysis
 
-Nástroj pro analýzu závislostí mezi zdrojovými soubory a určení požadavků na kompilaci.
+A tool for analyzing dependencies between source files and determining compilation requirements.
 
-## Popis
-Tento projekt implementuje analyzátor závislostí, který:
-1.  Načte graf závislostí (např. `fileA -> fileB`) z textového souboru.
-2.  Sestaví graf a jeho transpozici (obrácený graf).
-3.  Používá **Prohledávání do hloubky (DFS)** na obráceném grafu k nalezení všech souborů, které závisí na změněném souboru (tranzitivně).
+## Description
+This project implements a dependency analyzer that:
+1.  Reads a dependency graph (e.g. `fileA -> fileB`) from a text file.
+2.  Builds the graph and its transpose (the reversed graph).
+3.  Uses **Depth-First Search (DFS)** on the reversed graph to find all files that depend on the modified file (transitively).
 
-## Výstup
-Pro každý soubor vypíše seznam všech ostatních souborů, které je nutné překompilovat, pokud dojde k úpravě původního souboru.
+## Output
+For each file, it prints a list of all other files that must be recompiled if the original file is modified.

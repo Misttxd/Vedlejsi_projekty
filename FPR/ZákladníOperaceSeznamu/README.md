@@ -1,22 +1,22 @@
-# Projekt FPR: Základní operace se seznamy
+# FPR Project: Basic List Operations
 
-Tento projekt obsahuje kolekci základních funkcí pro manipulaci se seznamy v Haskellu.
+This project contains a collection of basic functions for manipulating lists in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `delkaSeznamu`: Vypočítá délku seznamu.
-*   `sectiPrvkySeznamu`: Vypočítá součet všech číselných prvků v seznamu.
-*   `obratSeznam`: Obrátí pořadí prvků v seznamu.
-*   `najdiMaximum`: Najde největší prvek v seznamu celých čísel.
-*   `najdiMinimum`: Najde nejmenší prvek v seznamu celých čísel.
-*   `odstranVsechnyVyskyt`: Odstraní všechny výskyty zadaného prvku ze seznamu.
-*   `opakujPrvek`: Vytvoří seznam opakováním zadaného prvku určitý početkrát.
-*   `sjednoceniSeznamu`: Vypočítá sjednocení dvou seznamů.
+*   `delkaSeznamu`: Calculates the length of a list.
+*   `sectiPrvkySeznamu`: Calculates the sum of all numeric elements in a list.
+*   `obratSeznam`: Reverses the order of elements in a list.
+*   `najdiMaximum`: Finds the largest element in a list of integers.
+*   `najdiMinimum`: Finds the smallest element in a list of integers.
+*   `odstranVsechnyVyskyt`: Removes all occurrences of a specified element from a list.
+*   `opakujPrvek`: Creates a list by repeating a specified element a certain number of times.
+*   `sjednoceniSeznamu`: Calculates the union of two lists.
 
-## Soubory
+## Files
 
-*   `ZákladníOperaceSeznamu.hs`: Zdrojový kód všech funkcí.
+*   `ZákladníOperaceSeznamu.hs`: Source code for all functions.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují základní nástroje pro práci se seznamy v funkcionálním programování.
+These functions provide basic tools for working with lists in functional programming.

@@ -1,10 +1,10 @@
-# JPA ukládání skóre
+# JPA Score Storage
 
-Cvičení nahrazuje původní ukládání skóre za JPA perzistenci nad H2 databází.
+The exercise replaces the original score storage with JPA persistence over an H2 database.
 
-## Funkce
+## Features
 
-- **Entita Score**: skóre je mapované jako JPA entita.
-- **EntityManager**: repository ukládá, načítá, upravuje a maže záznamy.
-- **Persistence konfigurace**: projekt obsahuje `persistence.xml`.
-- **Enum jako text**: obtížnost skóre se ukládá čitelně jako textová hodnota.
+- **Score entity**: Scores are mapped as a JPA entity.
+- **EntityManager**: The repository saves, loads, updates, and deletes records.
+- **Persistence configuration**: The project includes `persistence.xml`.
+- **Enum as text**: Score difficulty is stored as a readable text value.

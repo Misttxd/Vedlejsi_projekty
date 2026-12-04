@@ -1,14 +1,14 @@
-# Tréninkové scénáře
+# Practice Scenarios
 
-Tato složka obsahuje tematické scénáře pro procvičování na test z DS II.
+This folder contains topic-based scenarios for DS II test preparation.
 
 
-## Přehled scénářů
+## Scenario Overview
 
-- sprava-vazeb-a-xml-export - práce s vazebními tabulkami a export dat do XML.
-- vkladani-clanku-a-json-export - vložení článku přes proceduru a export do JSON.
-- dynamicke-tabulky-a-triggery - dynamické SQL, generování tabulek a watchdog trigger.
-- vzorkovani-a-vypocet-odmen - vzorkování dat a výpočet odměny za článek.
-- kontrola-konzistence-a-reporting - kontrola konzistence statistik a report oborů pro instituci.
+- sprava-vazeb-a-xml-export - working with junction tables and exporting data to XML.
+- vkladani-clanku-a-json-export - inserting an article through a procedure and exporting to JSON.
+- dynamicke-tabulky-a-triggery - dynamic SQL, table generation, and a watchdog trigger.
+- vzorkovani-a-vypocet-odmen - data sampling and calculating rewards for an article.
+- kontrola-konzistence-a-reporting - checking statistics consistency and reporting fields for an institution.
 
-Každý scénář obsahuje stejnou dvojici souborů: zadani.md, vypracovani.sql.
+Each scenario contains the same pair of files: zadani.md, vypracovani.sql.

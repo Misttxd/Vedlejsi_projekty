@@ -1,7 +1,7 @@
-﻿# Bankovní Systém - Statické Členy
+﻿# Banking System - Static Members
 
-Rozšíření bankovního systému o statické proměnné a metody.
+Extending the banking system with static variables and methods.
 
-## Koncepty
-- **Statické atributy**: Počítadlo instancí (objectsCount), základní úroková sazba.
-- **Statické metody**: Manipulace se statickými daty bez instance.
+## Concepts
+- **Static attributes**: An instance counter (objectsCount), a base interest rate.
+- **Static methods**: Manipulating static data without an instance.

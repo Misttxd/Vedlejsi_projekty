@@ -1,14 +1,14 @@
-# Algoritmy a logika v assembleru
+# Algorithms and Logic in Assembly
 
-Tento projekt demonstruje implementaci složitějších algoritmů a logiky v assembleru (NASM) ve spojení s jazykem C.
+This project demonstrates the implementation of more complex algorithms and logic in assembly (NASM) combined with C.
 
-## Obsah
+## Contents
 
-- **`c-main.c`**: Hlavní C kód, který volá funkce z assembleru a tiskne výsledky.
-- **`asm-module.asm`**: Modul v assembleru, který obsahuje dvě funkce:
-    - `palindrome`: Zjistí, zda je daný řetězec palindrom.
-    - `multi_f`: Implementuje vlastní multiplikační funkci.
+- **`c-main.c`**: The main C code, which calls assembly functions and prints the results.
+- **`asm-module.asm`**: An assembly module containing two functions:
+    - `palindrome`: Determines whether a given string is a palindrome.
+    - `multi_f`: Implements a custom multiplication function.
 
-## Cíl
+## Goal
 
-Cílem projektu je ukázat, jak implementovat algoritmy, které vyžadují více kroků a logických operací, v assembleru.
+The goal of the project is to show how to implement algorithms that require multiple steps and logical operations in assembly.

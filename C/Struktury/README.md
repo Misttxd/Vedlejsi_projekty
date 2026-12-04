@@ -1,34 +1,34 @@
-# Projekt 7: Report z dat o akciích
+# Project 7: Stock Data Report
 
-Tento program v C slouží jako nástroj pro generování HTML reportů z finančních dat. Program přijímá data ve formátu CSV ze standardního vstupu a na základě argumentů příkazové řádky generuje report pro specifickou akciovou značku (ticker).
+This C program is a tool for generating HTML reports from financial data. The program accepts CSV data from standard input and generates a report for a specific stock symbol (ticker) based on command-line arguments.
 
-## Funkcionalita
--   Načítá data o akciích (den, ticker, otevírací cena, zavírací cena, objem) z CSV.
--   Používá dynamicky alokované struktury pro uložení dat.
--   Identifikuje den s nejvyšším objemem obchodů pro zadaný ticker.
--   Generuje HTML stránku, která obsahuje:
-    -   Shrnutí pro den s nejvyšším objemem.
-    -   Tabulku všech načtených dat, kde jsou řádky pro sledovaný ticker zvýrazněny.
--   Formátuje velká čísla objemů pomocí podtržítek pro lepší čitelnost.
+## Functionality
+-   Reads stock data (day, ticker, opening price, closing price, volume) from CSV.
+-   Uses dynamically allocated structures to store data.
+-   Identifies the day with the highest trading volume for the specified ticker.
+-   Generates an HTML page containing:
+    -   A summary of the day with the highest volume.
+    -   A table of all loaded data, with rows for the selected ticker highlighted.
+-   Formats large volume numbers using underscores for better readability.
 
-## Použití
+## Usage
 
-Program vyžaduje dva argumenty příkazové řádky a data na standardním vstupu.
+The program requires two command-line arguments and data on standard input.
 
-### Argumenty
-1.  `ticker`: Značka akcie, která se má analyzovat (např. `AMC`).
-2.  `n`: Počet řádků (dní), které se mají načíst ze vstupu.
+### Arguments
+1.  `ticker`: The stock symbol to analyze (e.g. `AMC`).
+2.  `n`: The number of rows (days) to read from input.
 
-### Kompilace
+### Compilation
 ```sh
 gcc Projekt7_BRU0098.c -o report
 ```
 
-### Spuštění
-Vstupní CSV data je třeba přesměrovat do programu.
+### Running
+The input CSV data must be redirected into the program.
 
-**Příklad:**
-Obsah souboru `data.csv`:
+**Example:**
+Contents of `data.csv`:
 ```
 1,GME,150.50,160.75,12000
 2,AMC,30.25,35.50,85000
@@ -36,11 +36,11 @@ Obsah souboru `data.csv`:
 4,AMC,36.00,34.75,95000
 ```
 
-Spuštění z příkazové řádky:
+Running from the command line:
 ```sh
 ./report AMC 4 < data.csv > report.html
 ```
-Tento příkaz analyzuje 4 řádky dat pro ticker `AMC` a uloží výstup do souboru `report.html`.
+This command analyzes 4 rows of data for the ticker `AMC` and saves the output to `report.html`.
 
-### Příklad výstupu (`report.html`)
-Výstupem je kompletní HTML stránka obsahující shrnutí a tabulku s daty.
+### Example Output (`report.html`)
+The output is a complete HTML page containing a summary and a data table.

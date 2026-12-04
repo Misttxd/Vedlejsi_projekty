@@ -1,14 +1,14 @@
-# Předávání parametrů a návratové hodnoty
+# Passing Parameters and Return Values
 
-Tento projekt demonstruje, jak předávat parametry (pole a řetězce) z jazyka C do funkcí v assembleru (NASM) a jak vracet hodnoty zpět.
+This project demonstrates how to pass parameters (arrays and strings) from C to assembly (NASM) functions and return values.
 
-## Obsah
+## Contents
 
-- **`c-main.c`**: Hlavní C kód, který volá funkce z assembleru s různými parametry a tiskne výsledky.
-- **`asm-module.asm`**: Modul v assembleru, který obsahuje dvě hlavní funkce:
-    - `str_merge_diff`: Funkce pro práci s řetězci, která má za úkol vytvořit nový řetězec obsahující znaky, které jsou v prvním řetězci, ale ne ve druhém. V kódu je i druhá, opravená verze `str_merge_diff2`.
-    - `arr_sum_and_return`: Sečte prvky na zadaném indexu ze dvou polí a vrátí výsledek. Obsahuje kontrolu proti čtení mimo hranice pole.
+- **`c-main.c`**: The main C code, which calls assembly functions with various parameters and prints the results.
+- **`asm-module.asm`**: An assembly module containing two main functions:
+    - `str_merge_diff`: A string processing function intended to create a new string containing characters present in the first string but not in the second. The code also includes a second, corrected version, `str_merge_diff2`.
+    - `arr_sum_and_return`: Adds the elements at a specified index from two arrays and returns the result. Includes a check against reading beyond the array bounds.
 
-## Cíl
+## Goal
 
-Cílem projektu je ukázat konvence volání pro předávání složitějších datových typů jako jsou pole a řetězce do assembleru a jak bezpečně pracovat s ukazateli a vracet hodnoty.
+The goal of the project is to demonstrate calling conventions for passing more complex data types such as arrays and strings to assembly, and how to work safely with pointers and return values.

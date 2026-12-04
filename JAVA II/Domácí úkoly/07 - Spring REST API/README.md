@@ -1,10 +1,10 @@
 # Spring REST API
 
-Domácí úkol se Spring Boot serverem pro jednoduchou správu uživatelů.
+Homework with a Spring Boot server for simple user management.
 
-## Funkce
+## Features
 
-- **Entity User a Role**: základní JPA model pro uživatele a role.
-- **REST API**: CRUD operace pro uživatele pod `/api/users`.
-- **Webová stránka**: Thymeleaf stránka se seznamem uživatelů a mazáním záznamů.
-- **H2 databáze**: lokální databáze pro vývoj a testování.
+- **User and Role entities**: A basic JPA model for users and roles.
+- **REST API**: CRUD operations for users under `/api/users`.
+- **Web page**: A Thymeleaf page with a user list and record deletion.
+- **H2 database**: A local database for development and testing.

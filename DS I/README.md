@@ -1,15 +1,15 @@
-# Databázové Systémy I (DS I)
+# Database Systems I (DS I)
 
-Tento adresář obsahuje materiály a projekty související s databázovými systémy.
+This directory contains materials and projects related to database systems.
 
-## Struktura
+## Structure
 
-### Projekt
-Návrh a implementace databáze pro ""Rytmickou hru"".
-- **DDL_script.sql**: Skript pro vytvoření struktury databáze (tabulky, klíče).
-- **DML_script.sql**: Skript pro naplnění databáze testovacími daty.
-- **projekt_latex.tex**: Zdrojový kód dokumentace v LaTeXu.
-- **relacni_model.png**: Diagram relačního modelu databáze.
+### Project
+Design and implementation of a database for a ""Rhythm Game"".
+- **DDL_script.sql**: A script for creating the database structure (tables, keys).
+- **DML_script.sql**: A script for populating the database with test data.
+- **projekt_latex.tex**: Documentation source code in LaTeX.
+- **relacni_model.png**: A diagram of the database relational model.
 
-### Testy a Cvičení
-Obsahuje SQL skripty s řešením příkladů a testových úloh zaměřených na dotazování (SELECT, JOIN, GROUP BY, atd.) nad databází RVVI (vědecké výstupy).
+### Tests and Exercises
+Contains SQL scripts with solutions to examples and test tasks focused on querying (SELECT, JOIN, GROUP BY, etc.) the RVVI database (research outputs).

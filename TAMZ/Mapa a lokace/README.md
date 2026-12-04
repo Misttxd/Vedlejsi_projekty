@@ -1,22 +1,22 @@
-# Mapa a lokace
+# Map and Location
 
-Ionic React aplikace pro vyhledávání míst přes OpenStreetMap Nominatim a jejich zobrazení na mapě pomocí Leafletu.
+An Ionic React application for searching for places through OpenStreetMap Nominatim and displaying them on a map using Leaflet.
 
-## Popis funkčnosti
-- Vyhledává místo podle názvu zadaného uživatelem.
-- Ukládá nalezená místa do seznamu se souřadnicemi.
-- Přepíná mezi formulářem se seznamem míst a mapovým pohledem.
-- Zobrazuje uložená místa jako markery na mapě.
-- Obsahuje základní unit test a Cypress e2e test.
+## Functionality Description
+- Searches for a place by the name entered by the user.
+- Saves found places to a list with coordinates.
+- Switches between a form with a list of places and a map view.
+- Displays saved places as markers on the map.
+- Includes a basic unit test and a Cypress e2e test.
 
-## Spuštění
+## Running
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Ověření
+## Verification
 
 ```bash
 npm run build

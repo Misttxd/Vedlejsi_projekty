@@ -1,8 +1,8 @@
-# Žárliví Manželé
+# Jealous Husbands
 
-Řešitel logické hádanky "Žárliví manželé" (varianta problému misionářů a kanibalů).
+A solver for the "Jealous Husbands" logic puzzle (a variant of the missionaries and cannibals problem).
 
-## Přístup
-- Používá **Prohledávání do šířky (BFS)** k prozkoumání stavového prostoru.
-- Hledá nejkratší sekvenci tahů pro přepravu všech párů přes řeku.
-- Kontroluje platnost stavů (manželé nesmí nechat své ženy s jinými muži bez dozoru).
+## Approach
+- Uses **Breadth-First Search (BFS)** to explore the state space.
+- Finds the shortest sequence of moves to transport all couples across the river.
+- Checks state validity (husbands must not leave their wives with other men unsupervised).

@@ -1,10 +1,10 @@
-# Builder, Log4j2 a equals-hashCode
+# Builder, Log4j2, and equals-hashCode
 
-Cvičení rozšiřuje JavaFX hru o builder pro nastavení, logování a korektní porovnávání skóre.
+The exercise extends a JavaFX game with a settings builder, logging, and correct score comparison.
 
-## Funkce
+## Features
 
-- **Builder**: konfigurace hry přes třídu `Setting`.
-- **Log4j2**: logování vybraných akcí a pohybu entit.
-- **equals a hashCode**: logické porovnávání skóre.
-- **Herní základ**: zachovaná JavaFX hra s dělem, střelami a UFO.
+- **Builder**: Game configuration through the `Setting` class.
+- **Log4j2**: Logging selected actions and entity movement.
+- **equals and hashCode**: Logical score comparison.
+- **Game foundation**: The original JavaFX game with a cannon, projectiles, and UFOs is preserved.

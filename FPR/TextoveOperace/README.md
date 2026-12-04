@@ -1,17 +1,17 @@
-# Projekt FPR: Textové operace
+# FPR Project: Text Operations
 
-Tento projekt obsahuje kolekci funkcí pro manipulaci s textovými řetězci v Haskellu.
+This project contains a collection of functions for manipulating text strings in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `prevedNaVelkaPismena`: Převede všechna písmena v řetězci na velká.
-*   `odstranVelkaPismena`: Odstraní všechna velká písmena z řetězce.
-*   `sestavTextOpakovanim`: Sestaví text opakováním zadaných částí textu.
+*   `prevedNaVelkaPismena`: Converts all letters in a string to uppercase.
+*   `odstranVelkaPismena`: Removes all uppercase letters from a string.
+*   `sestavTextOpakovanim`: Builds text by repeating specified text fragments.
 
-## Soubory
+## Files
 
-*   `TextoveOperace.hs`: Zdrojový kód všech funkcí.
+*   `TextoveOperace.hs`: Source code for all functions.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují nástroje pro transformaci a generování textových dat.
+These functions provide tools for transforming and generating text data.

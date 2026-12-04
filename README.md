@@ -1,33 +1,33 @@
-# Vedlejší projekty
+# Side Projects
 
-Tento repozitář obsahuje sbírku mých projektů, cvičení a úkolů z různých předmětů a oblastí programování. Slouží jako přehled technologií, jazyků a architektur, kterým jsem se věnoval.
+This repository contains a collection of my projects, exercises, and assignments from various courses and areas of programming. It serves as an overview of the technologies, languages, and architectures I have worked with.
 
-## Přehled předmětů a projektů
+## Overview of Courses and Projects
 
-| Předmět / Oblast | Popis | Složka |
+| Course / Area | Description | Folder |
 | --- | --- | --- |
-| **ALG I** | Slévání seřazených seznamů (C++ a Python) | [ALG I](./ALG%20I) |
-| **ALG II** | Datové struktury a pokročilé grafové algoritmy (C++) | [ALG II](./ALG%20II) |
-| **ASM** | Práce s pamětí, registry a nízkoúrovňové operace (NASM & C) | [ASM](./ASM) |
-| **C** | Základy programování v C, dynamická alokace, editace CSV | [C](./C) |
-| **CUDA** | Paralelní výpočty a zpracování obrazu na GPU | [CUDA](./CUDA) |
-| **DS I** | SQL cvičení, DDL/DML návrh a relační modely | [DS I](./DS%20I) |
-| **DS II** | Tréninkové scénáře PL/SQL, triggery, funkce a procedury | [DS II](./DS%20II) |
-| **FPR** | Cvičení v jazyce Haskell (bludiště, algoritmy, typy) | [FPR](./FPR) |
-| **Java I** | Semestrální projekt rytmické hry v JavaFX s H2 databází | [Java I](./Java%20I) |
-| **Java II** | Pokročilá Java, Spring Boot REST API, Hibernate a JPA | [Java II](./Java%20II) |
-| **MCU** | Programování embedded systémů (LED, LCD, senzory) v C++ | [MCU](./MCU) |
-| **OOP** | Základy OOP v C++ (dědičnost, polymorfismus, zapouzdření) | [OOP](./OOP) |
-| **SKJ** | S3-like Object Storage API ve FastAPI s SQLAlchemy | [SKJ](./SKJ) |
-| **TAMZ** | Hybridní mobilní aplikace a Phaser 2D hra v JavaScriptu/Vite | [TAMZ](./TAMZ) |
-| **TDS** | Komplexní návrh a optimalizace SQL schématu pro rytmickou hru | [TDS](./TDS) |
-| **URO** | Tvorba GUI v Pythonu (CustomTkinter) a C++ (Qt Widgets) | [URO](./URO) |
+| **ALG I** | Merging sorted lists (C++ and Python) | [ALG I](./ALG%20I) |
+| **ALG II** | Data structures and advanced graph algorithms (C++) | [ALG II](./ALG%20II) |
+| **ASM** | Working with memory, registers, and low-level operations (NASM & C) | [ASM](./ASM) |
+| **C** | C programming basics, dynamic allocation, CSV editing | [C](./C) |
+| **CUDA** | Parallel computing and image processing on the GPU | [CUDA](./CUDA) |
+| **DS I** | SQL exercises, DDL/DML design, and relational models | [DS I](./DS%20I) |
+| **DS II** | PL/SQL practice scenarios, triggers, functions, and procedures | [DS II](./DS%20II) |
+| **FPR** | Haskell exercises (mazes, algorithms, types) | [FPR](./FPR) |
+| **Java I** | A semester rhythm game project in JavaFX with an H2 database | [Java I](./Java%20I) |
+| **Java II** | Advanced Java, Spring Boot REST API, Hibernate, and JPA | [Java II](./Java%20II) |
+| **MCU** | Embedded system programming (LEDs, LCDs, sensors) in C++ | [MCU](./MCU) |
+| **OOP** | OOP basics in C++ (inheritance, polymorphism, encapsulation) | [OOP](./OOP) |
+| **SKJ** | An S3-like Object Storage API in FastAPI with SQLAlchemy | [SKJ](./SKJ) |
+| **TAMZ** | Hybrid mobile applications and a Phaser 2D game in JavaScript/Vite | [TAMZ](./TAMZ) |
+| **TDS** | Comprehensive SQL schema design and optimization for a rhythm game | [TDS](./TDS) |
+| **URO** | GUI development in Python (CustomTkinter) and C++ (Qt Widgets) | [URO](./URO) |
 
-## Hlavní semestrální projekty
+## Main Semester Projects
 
-V tomto repozitáři se nachází několik velkých semestrálních projektů:
-1. **[Rytmická hra v JavaFX](./Java%20I/Rytmick%C3%A1_hra)** - Desktopová hra založená na trefování rytmu skladeb s vlastním bodováním a lokálním ukládáním.
-2. **[Object Storage API (FastAPI)](./SKJ/Projekt)** - Backendová služba pro ukládání objektů (podobná AWS S3) s podporou billing limitů, soft-delete a verzování.
-3. **[Task Manager (Qt & Python)](./URO)** - Správce úkolů s grafickým rozhraním vytvořený jak v Pythonu (CustomTkinter), tak v C++ (Qt Widgets).
+This repository contains several major semester projects:
+1. **[JavaFX Rhythm Game](./Java%20I/Rytmick%C3%A1_hra)** - A desktop game based on hitting the rhythm of songs, with custom scoring and local storage.
+2. **[Object Storage API (FastAPI)](./SKJ/Projekt)** - A backend service for object storage (similar to AWS S3) with support for billing limits, soft-delete, and versioning.
+3. **[Task Manager (Qt & Python)](./URO)** - A task manager with a graphical interface, implemented in both Python (CustomTkinter) and C++ (Qt Widgets).
 
-Podrobné spouštěcí instrukce pro tyto hlavní projekty naleznete v jejich konkrétních složkách.
+Detailed startup instructions for these main projects can be found in their respective folders.

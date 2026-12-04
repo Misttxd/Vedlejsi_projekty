@@ -1,10 +1,10 @@
-# Internacionalizace
+# Internationalization
 
-Domácí úkol doplňuje rytmickou hru o lokalizované texty přes Java `ResourceBundle`.
+The homework adds localized text to the rhythm game through Java `ResourceBundle`.
 
-## Funkce
+## Features
 
-- **ResourceBundle**: texty jsou uložené v `messages.properties` souborech.
-- **Čeština a angličtina**: projekt obsahuje českou a anglickou lokalizaci.
-- **Nastavení hry**: lokalizované menu a obrazovky nastavení.
-- **Rytmická hra**: zachovává herní mechaniky, mapy a skóre.
+- **ResourceBundle**: Text is stored in `messages.properties` files.
+- **Czech and English**: The project includes Czech and English localization.
+- **Game settings**: Localized menus and settings screens.
+- **Rhythm game**: Preserves game mechanics, maps, and scores.

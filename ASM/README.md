@@ -1,21 +1,21 @@
 ﻿# Assembler (ASM)
 
-Tento adresář obsahuje projekty a cvičení zaměřená na nízkoúrovňové programování v jazyce Assembly (NASM), často ve spojení s jazykem C pro vstup/výstup.
+This directory contains projects and exercises focused on low-level programming in Assembly (NASM), often combined with C for input/output.
 
-## Obsah
+## Contents
 
-### Algoritmy a logika
-- Implementace základních logických operací a řídicích struktur.
-- Podmíněné skoky, cykly a bitové operace.
+### Algorithms and Logic
+- Implementation of basic logical operations and control structures.
+- Conditional jumps, loops, and bitwise operations.
 
-### Proměnné
-- Práce s registry a pamětí.
-- Definice a manipulace s datovými typy (byte, word, dword).
+### Variables
+- Working with registers and memory.
+- Defining and manipulating data types (byte, word, dword).
 
-### Práce s poli a řetězci
-- Adresování paměti a iterace přes pole.
-- Manipulace s textovými řetězci na nízké úrovni.
+### Working with Arrays and Strings
+- Memory addressing and iterating over arrays.
+- Low-level manipulation of text strings.
 
-### Předávání parametrů a návratové hodnoty
-- Volací konvence (calling conventions) mezi C a ASM.
-- Práce se zásobníkem (stack) a předávání argumentů funkcím.
+### Passing Parameters and Return Values
+- Calling conventions between C and ASM.
+- Working with the stack and passing arguments to functions.

@@ -1,10 +1,10 @@
-# Jazyk Java II
+# The Java II Language Course
 
-Tato složka obsahuje vypracovaná cvičení, domácí úkoly a semestrální projekt z předmětu Java II. Uspořádání navazuje na styl repozitáře Vedlejší projekty: krátké popisy, samostatné README soubory v podsložkách a zdrojové kódy bez lokálních build výstupů.
+This folder contains completed exercises, homework, and a semester project from the Java II course. The organization follows the style of the Side Projects repository: short descriptions, separate README files in subfolders, and source code without local build outputs.
 
-## Obsah
+## Contents
 
-- [Cvičení](./Cvičení/README.md): menší laboratorní projekty zaměřené na Maven, Log4j2, Lombok, JPA, Spring, reflection a lokalizaci.
-- [Domácí úkoly](<./Domácí úkoly/README.md>): navazující úkoly nad rytmickou hrou a Spring serverem.
-- [Semestrální projekt - Rytmická hra](<./Semestrální projekt - Rytmická hra/README.md>): JavaFX hra doplněná o Spring Boot server pro správu hráčů, map a skóre.
-- [Zadání](./Zadání/README.md): přepisy zadání cvičení a domácích úkolů.
+- [Exercises](./Cvičení/README.md): smaller laboratory projects focused on Maven, Log4j2, Lombok, JPA, Spring, reflection, and localization.
+- [Homework](<./Domácí úkoly/README.md>): follow-up assignments involving the rhythm game and Spring server.
+- [Semester Project - Rhythm Game](<./Semestrální projekt - Rytmická hra/README.md>): a JavaFX game extended with a Spring Boot server for managing players, maps, and scores.
+- [Assignments](./Zadání/README.md): transcriptions of exercise and homework assignments.

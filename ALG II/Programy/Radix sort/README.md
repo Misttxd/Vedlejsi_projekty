@@ -1,7 +1,7 @@
 # Radix Sort
 
-Implementace řadícího algoritmu Radix Sort pro celá čísla.
+An implementation of the Radix Sort algorithm for integers.
 
-## Popis
-- Řadí čísla zpracováním jednotlivých cifer.
-- Používá **Counting Sort** jako stabilní podprogram pro řazení podle aktuální cifry (exponentu).
+## Description
+- Sorts numbers by processing individual digits.
+- Uses **Counting Sort** as a stable subroutine for sorting by the current digit (exponent).

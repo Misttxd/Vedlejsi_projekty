@@ -1,22 +1,22 @@
-# Projekt FPR: Matematické funkce
+# FPR Project: Mathematical Functions
 
-Tento projekt obsahuje kolekci základních matematických funkcí implementovaných v Haskellu.
+This project contains a collection of basic mathematical functions implemented in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `vypocitejMocninu`: Vypočítá druhou mocninu čísla.
-*   `vypocitejFaktorial`: Vypočítá faktoriál nezáporného celého čísla.
-*   `vypocitejFibonacci`: Vypočítá n-tý člen Fibonacciho posloupnosti.
-*   `jePrvocislo`: Ověří, zda je číslo prvočíslem.
-*   `nejvetsiSpolecnyDelitel`: Vypočítá největší společný dělitel dvou čísel.
-*   `jePrestupnyRok`: Ověří, zda je zadaný rok přestupný.
-*   `najdiDelitele`: Najde všechny kladné dělitele celého čísla.
-*   `sectiKladnePrvky`: Vypočítá součet všech kladných celých čísel v seznamu.
+*   `vypocitejMocninu`: Calculates the square of a number.
+*   `vypocitejFaktorial`: Calculates the factorial of a non-negative integer.
+*   `vypocitejFibonacci`: Calculates the n-th term of the Fibonacci sequence.
+*   `jePrvocislo`: Checks whether a number is prime.
+*   `nejvetsiSpolecnyDelitel`: Calculates the greatest common divisor of two numbers.
+*   `jePrestupnyRok`: Checks whether the specified year is a leap year.
+*   `najdiDelitele`: Finds all positive divisors of an integer.
+*   `sectiKladnePrvky`: Calculates the sum of all positive integers in a list.
 
-## Soubory
+## Files
 
-*   `MatematickeFunkce.hs`: Zdrojový kód všech funkcí.
+*   `MatematickeFunkce.hs`: Source code for all functions.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují základní matematické operace pro různé výpočty.
+These functions provide basic mathematical operations for various calculations.

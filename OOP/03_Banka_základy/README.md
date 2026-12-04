@@ -1,7 +1,7 @@
-﻿# Bankovní Systém - Základy
+﻿# Banking System - Basics
 
-Základní návrh tříd pro bankovní systém.
+A basic class design for a banking system.
 
-## Třídy
-- **Client**: Reprezentuje klienta banky (kód, jméno).
-- **Account**: Reprezentuje bankovní účet (číslo, zůstatek, vlastník).
+## Classes
+- **Client**: Represents a bank client (code, name).
+- **Account**: Represents a bank account (number, balance, owner).

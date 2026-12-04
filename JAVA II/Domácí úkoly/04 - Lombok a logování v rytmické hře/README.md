@@ -1,10 +1,10 @@
-# Lombok a logování v rytmické hře
+# Lombok and Logging in the Rhythm Game
 
-Domácí úkol pracuje s rytmickou JavaFX hrou a doplňuje části požadované v zadání okolo konfigurace, logování a jednoduššího modelového kódu.
+The homework works with a JavaFX rhythm game and adds the parts required by the assignment around configuration, logging, and simpler model code.
 
-## Funkce
+## Features
 
-- **Rytmická hra**: noty padají do jednotlivých drah a hráč je trefuje při průchodu hit zónou.
-- **Nastavení hry**: ovládání hlasitosti a kláves pro jednotlivé dráhy.
-- **Mapy a skóre**: načítání map a ukládání výsledků hry.
-- **Logování**: projekt obsahuje konfiguraci Log4j2.
+- **Rhythm game**: Notes fall into individual lanes, and the player hits them as they pass through the hit zone.
+- **Game settings**: Volume control and keys for individual lanes.
+- **Maps and scores**: Loading maps and saving game results.
+- **Logging**: The project includes Log4j2 configuration.

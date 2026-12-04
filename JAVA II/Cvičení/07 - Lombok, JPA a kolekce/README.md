@@ -1,10 +1,10 @@
-# Lombok, JPA a kolekce
+# Lombok, JPA, and Collections
 
-Cvičení obsahuje sadu menších úloh zaměřených na Lombok, práci s kolekcemi, logování a JPA entity.
+The exercise contains a set of smaller tasks focused on Lombok, collections, logging, and JPA entities.
 
-## Funkce
+## Features
 
-- **Úklid krabic**: skládání krabic do police, vlastní výjimka a logování chybových stavů.
-- **Cestovní agentura**: model osob a lístků s dědičností, `equals`, `hashCode` a `toString` přes Lombok.
-- **JPA model měst**: entity `Country`, `City` a `Building` s vazbou město-budovy.
-- **Criteria API**: dotaz pro výběr budov podle rozsahu počtu podlaží.
+- **Box organization**: Arranging boxes on a shelf, a custom exception, and logging error states.
+- **Travel agency**: A model of people and tickets with inheritance, `equals`, `hashCode`, and `toString` through Lombok.
+- **JPA city model**: The entities `Country`, `City`, and `Building` with a city-buildings relationship.
+- **Criteria API**: A query for selecting buildings by a range of floor counts.

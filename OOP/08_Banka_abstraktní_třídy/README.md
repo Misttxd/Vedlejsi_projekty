@@ -1,7 +1,7 @@
-﻿# Bankovní Systém - Abstraktní Třídy
+﻿# Banking System - Abstract Classes
 
-Definice rozhraní pomocí abstraktních tříd.
+Defining interfaces using abstract classes.
 
-## Koncepty
-- **Čistě virtuální metody**: Metody bez implementace (= 0).
-- **Abstraktní třída**: Třída, od které nelze vytvořit instanci (slouží jako předloha).
+## Concepts
+- **Pure virtual methods**: Methods without an implementation (= 0).
+- **Abstract class**: A class that cannot be instantiated (serves as a template).

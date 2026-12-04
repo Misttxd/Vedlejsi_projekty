@@ -1,7 +1,7 @@
-﻿# Pole Objektů
+﻿# Array of Objects
 
-Práce s dynamickým polem ukazatelů na objekty.
+Working with a dynamic array of pointers to objects.
 
-## Koncepty
-- Pole ukazatelů
-- Destruktory a čištění paměti
+## Concepts
+- Arrays of pointers
+- Destructors and memory cleanup

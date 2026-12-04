@@ -1,9 +1,9 @@
-# Skriptovací jazyky (SKJ)
+# Scripting Languages (SKJ)
 
-Tato složka obsahuje projekt z předmětu SKJ zaměřený na návrh backendové služby typu object storage (S3-like) ve FastAPI.
+This folder contains a project from the SKJ course focused on designing an object storage (S3-like) backend service in FastAPI.
 
-## Obsah:
+## Contents:
 
-- [Projekt - Object Storage API (FastAPI, SQLAlchemy, Pydantic, Alembic)](./Projekt/)
+- [Project - Object Storage API (FastAPI, SQLAlchemy, Pydantic, Alembic)](./Projekt/)
 
-Projekt zahrnuje upload/download objektů, správu bucketů, účtování přenosů dat (billing) a soft delete logiku.
+The project includes object uploads/downloads, bucket management, data transfer billing, and soft delete logic.

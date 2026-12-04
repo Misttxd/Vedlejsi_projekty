@@ -1,9 +1,9 @@
-# Maven pluginy a spouštěcí skript
+# Maven Plugins and Startup Script
 
-Domácí úkol doplňuje Maven konfiguraci hry tak, aby bylo možné vytvořit JAR balíček s knihovnami a spouštěcí skript.
+The homework extends the game's Maven configuration to allow a JAR package with libraries and a startup script to be created.
 
-## Funkce
+## Features
 
-- **Maven balení**: konfigurace pro sestavení aplikace a závislostí.
-- **Spouštěcí skript**: soubor `run.bat` pro spuštění hry mimo IDE.
-- **JavaFX hra**: jednoduchý herní projekt s grafickými entitami a mapami.
+- **Maven packaging**: Configuration for building the application and dependencies.
+- **Startup script**: A `run.bat` file for running the game outside an IDE.
+- **JavaFX game**: A simple game project with graphical entities and maps.

@@ -1,8 +1,8 @@
-# Kruskalův Algoritmus
+# Kruskal's Algorithm
 
-Implementace Kruskalova algoritmu pro nalezení minimální kostry grafu (MST).
+An implementation of Kruskal's algorithm for finding a minimum spanning tree (MST).
 
-## Funkce
-- **Union-Find**: Používá strukturu sjednocení podle velikosti a kompresi cesty pro efektivitu.
-- **Řazení hran**: Řadí hrany podle váhy pro zpracování od nejmenší.
-- **Výpočet MST**: Počítá celkovou váhu minimální kostry.
+## Features
+- **Union-Find**: Uses union by size and path compression for efficiency.
+- **Edge sorting**: Sorts edges by weight to process the smallest first.
+- **MST calculation**: Calculates the total weight of the minimum spanning tree.

@@ -1,23 +1,23 @@
-# Projekt 1: Bankomat
+# Project 1: ATM
 
-Jednoduchý program v jazyce C, který simuluje funkci bankomatu. Pro zadanou celkovou částku vypočítá a vypíše nejmenší možný počet bankovek potřebných k jejímu vyplacení.
+A simple C program that simulates an ATM. For a given total amount, it calculates and prints the smallest possible number of banknotes needed to pay it out.
 
-## Použití
+## Usage
 
-### Kompilace
-Pro zkompilování programu použijte překladač GCC:
+### Compilation
+Use the GCC compiler to compile the program:
 ```sh
 gcc Projekt1_BRU0098_2.c -o projekt1
 ```
 
-### Spuštění
-Program spustíte z příkazové řádky:
+### Running
+Run the program from the command line:
 ```sh
 ./projekt1
 ```
 
-### Příklad výstupu
-Program má napevno nastavenou částku `9420`. Výstup pro tuto hodnotu je:
+### Example Output
+The program has a hardcoded amount of `9420`. The output for this value is:
 ```
 Bankovka 5000: 1x
 Bankovka 2000: 2x

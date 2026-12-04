@@ -1,15 +1,15 @@
 # Portfolio Landing Page (React)
 
-Responzivní portfolio/landing page vytvořená v Reactu a TypeScriptu. Projekt slouží jako prezentační web s úvodní sekcí, technologiemi, ukázkovými projekty a kontaktním formulářem.
+A responsive portfolio/landing page created in React and TypeScript. The project serves as a presentation website with an introductory section, technologies, sample projects, and a contact form.
 
-## Popis funkčnosti
-- Zobrazuje osobní portfolio s navigací mezi sekcemi.
-- Obsahuje animovanou hero část, orbitální grafiku a interaktivní prvky.
-- Představuje technologie, zkušenosti a vybrané projekty.
-- Obsahuje kontaktní formulář vytvořený pomocí `react-hook-form`.
-- Využívá responzivní layout pro desktop i mobil.
+## Functionality Description
+- Displays a personal portfolio with navigation between sections.
+- Includes an animated hero section, orbital graphics, and interactive elements.
+- Presents technologies, experience, and selected projects.
+- Includes a contact form created using `react-hook-form`.
+- Uses a responsive layout for desktop and mobile.
 
-## Technologie
+## Technologies
 - React
 - TypeScript
 - Vite
@@ -17,24 +17,24 @@ Responzivní portfolio/landing page vytvořená v Reactu a TypeScriptu. Projekt 
 - Lucide React
 - React Hook Form
 
-## Sestavení a spuštění
+## Building and Running
 
-Pro spuštění aplikace je vyžadován nainstalovaný **Node.js** (verze 18 nebo novější).
+**Node.js** (version 18 or newer) must be installed to run the application.
 
-### 1. Instalace závislostí:
+### 1. Installing dependencies:
 ```bash
 npm install
 ```
 
-### 2. Spuštění lokálního vývojového serveru:
+### 2. Starting the local development server:
 ```bash
 npm run dev
 ```
-Aplikace bude po spuštění serveru dostupná na adrese uvedené v konzoli (obvykle `http://localhost:5173`).
+After the server starts, the application will be available at the address shown in the console (usually `http://localhost:5173`).
 
-### 3. Sestavení produkčního balíčku:
+### 3. Building a production package:
 ```bash
 npm run build
 ```
-Výsledné statické soubory naleznete v adresáři `dist/`.
+The resulting static files can be found in the `dist/` directory.
 

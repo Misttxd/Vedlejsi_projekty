@@ -1,10 +1,10 @@
-# Logování Log4j2
+# Log4j2 Logging
 
-Domácí úkol přidává do rytmické hry knihovnu Log4j2 a základní logovací konfiguraci.
+The homework adds the Log4j2 library and basic logging configuration to the rhythm game.
 
-## Funkce
+## Features
 
-- **Log4j2 konfigurace**: logování do konzole a souboru.
-- **Více úrovní logů**: projekt používá informační i chybové logovací zprávy.
-- **Rytmická hra**: zachovává základní herní smyčku, skóre, noty a mapy.
-- **Maven závislosti**: projekt obsahuje potřebné knihovny pro logování.
+- **Log4j2 configuration**: Logging to the console and a file.
+- **Multiple log levels**: The project uses both informational and error log messages.
+- **Rhythm game**: Preserves the basic game loop, scores, notes, and maps.
+- **Maven dependencies**: The project includes the necessary logging libraries.

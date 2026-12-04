@@ -1,10 +1,10 @@
-# Reflection a lokalizace
+# Reflection and Localization
 
-Cvičení rozšiřuje JavaFX hru o univerzální editační dialog založený na Java Reflection a lokalizaci textů.
+The exercise extends a JavaFX game with a universal editing dialog based on Java Reflection and text localization.
 
-## Funkce
+## Features
 
-- **Reflection editor**: dialog načítá JavaBean properties přes `Introspector` a `PropertyDescriptor`.
-- **Anotace `@MyEdit`**: určuje viditelnost a režim pouze pro čtení u editovaných vlastností.
-- **ResourceBundle**: popisky vlastností jsou připravené pro angličtinu a češtinu.
-- **Skóre v JPA**: skóre je uložitelné jako entita a enum obtížnosti se ukládá textově.
+- **Reflection editor**: The dialog loads JavaBean properties through `Introspector` and `PropertyDescriptor`.
+- **`@MyEdit` annotation**: Determines visibility and read-only mode for edited properties.
+- **ResourceBundle**: Property labels are prepared for English and Czech.
+- **Scores in JPA**: Scores can be stored as an entity, and the difficulty enum is stored as text.

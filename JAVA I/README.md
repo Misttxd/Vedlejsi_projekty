@@ -1,7 +1,7 @@
 # Java I
 
-Tato složka obsahuje semestrální projekt a výukové materiály z předmětu Java I. Kurz je zaměřen na seznámení se s jazykem Java pomocí tvorby desktopových aplikací (např. pomocí JavaFX) nebo sestavení backend projektů.
+This folder contains a semester project and teaching materials from the Java I course. The course introduces the Java language through the creation of desktop applications (e.g. using JavaFX) or backend projects.
 
-## Obsah složky
+## Folder Contents
 
-- **[Rytmická hra](./Rytmická_hra)** - Semestrální projekt zabývající se tvorbou rytmické hry. Aplikace dokáže rozeznávat úhozy v rytmice během přehrávání dané hudby či stopáže formou padajících not. Poskytuje zároveň hodnocení přesnosti pro každého uživatele odděleně od ostatních v interní H2 databázi výsledků.
+- **[Rhythm Game](./Rytmická_hra)** - A semester project focused on creating a rhythm game. The application detects rhythmic keystrokes while music or a track plays, using falling notes. It also provides accuracy ratings for each user separately in an internal H2 results database.

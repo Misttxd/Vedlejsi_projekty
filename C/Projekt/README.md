@@ -1,27 +1,27 @@
-# Projekt: Interaktivní CSV editor
+# Project: Interactive CSV Editor
 
-Tento projekt je nástroj příkazové řádky napsaný v jazyce C pro interaktivní manipulaci s daty v souborech formátu CSV. Program načte data do paměti a umožňuje uživateli provádět databázové operace, jako je přidávání řádků/sloupců a výpočet statistik.
+This project is a command-line tool written in C for interactively manipulating data in CSV files. The program loads data into memory and allows the user to perform database operations such as adding rows/columns and calculating statistics.
 
-## Funkcionalita
+## Functionality
 
--   Načítání a parsování CSV souborů.
--   Dynamická alokace paměti pro uložení datové struktury.
--   Interaktivní konzole pro zadávání příkazů.
--   Provádění operací pro úpravu dat (přidání řádku/sloupce).
--   Výpočet agregovaných dat (průměr, min, max, suma).
--   Uložení upravených dat do výstupního souboru.
+-   Loading and parsing CSV files.
+-   Dynamic memory allocation for storing the data structure.
+-   An interactive console for entering commands.
+-   Performing data editing operations (adding a row/column).
+-   Calculating aggregate data (average, min, max, sum).
+-   Saving modified data to an output file.
 
-## Použití
-Tento projekt slouží jako praktické cvičení pro manipulaci s CSV soubory, správu dynamické paměti a návrh uživatelského rozhraní příkazové řádky (CLI) v C.
+## Usage
+This project serves as a practical exercise in manipulating CSV files, managing dynamic memory, and designing a command-line interface (CLI) in C.
 
 
-## Příkazy
+## Commands
 
--   `addrow <hodnota1>,<hodnota2>,...`: Přidá nový řádek. Počet hodnot musí odpovídat počtu sloupců.
--   `addcol <název> <hodnota1>,<hodnota2>,...`: Přidá nový sloupec. Počet hodnot musí odpovídat počtu řádků.
--   `average <název-sloupce>`: Vypíše průměrnou hodnotu zadaného sloupce.
--   `max <název-sloupce>`: Vypíše největší hodnotu zadaného sloupce.
--   `min <název-sloupce>`: Vypíše nejmenší hodnotu zadaného sloupce.
--   `sum <název-sloupce>`: Vypíše součet hodnot zadaného sloupce.
--   `print`: Vypíše aktuální stav databáze do konzole.
--   `exit`: Uloží změny do výstupního souboru a ukončí program.
+-   `addrow <hodnota1>,<hodnota2>,...`: Adds a new row. The number of values must match the number of columns.
+-   `addcol <název> <hodnota1>,<hodnota2>,...`: Adds a new column. The number of values must match the number of rows.
+-   `average <název-sloupce>`: Prints the average value of the specified column.
+-   `max <název-sloupce>`: Prints the largest value in the specified column.
+-   `min <název-sloupce>`: Prints the smallest value in the specified column.
+-   `sum <název-sloupce>`: Prints the sum of the values in the specified column.
+-   `print`: Prints the current state of the database to the console.
+-   `exit`: Saves changes to the output file and exits the program.

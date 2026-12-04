@@ -1,10 +1,10 @@
-# Vlákna a internacionalizace
+# Threads and Internationalization
 
-Domácí úkol rozšiřuje rytmickou hru o samostatně běžící herní entity a lokalizované texty.
+The homework extends the rhythm game with independently running game entities and localized text.
 
-## Funkce
+## Features
 
-- **Vlákna**: vybrané herní objekty mohou měnit stav nezávisle na hlavní smyčce.
-- **Synchronizace**: práce s kolekcemi entit je připravená na bezpečnější průběh při souběhu.
-- **Lokalizace**: texty hry jsou oddělené do resource bundle souborů.
-- **Rytmická mechanika**: zachovává skóre, combo, overdrive a vyhodnocení zásahů not.
+- **Threads**: Selected game objects can change state independently of the main loop.
+- **Synchronization**: Entity collection handling is prepared for safer concurrent execution.
+- **Localization**: Game text is separated into resource bundle files.
+- **Rhythm mechanics**: Preserves scores, combo, overdrive, and note hit evaluation.

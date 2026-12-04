@@ -1,26 +1,26 @@
-# Projekt FPR: Operace s GUI strukturami
+# FPR Project: GUI Structure Operations
 
-Tento projekt obsahuje kolekci funkcí pro manipulaci s hierarchickými strukturami grafického uživatelského rozhraní (GUI) v Haskellu.
+This project contains a collection of functions for manipulating hierarchical graphical user interface (GUI) structures in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `spocitejTlacitka`: Spočítá celkový počet tlačítek v GUI struktuře.
-*   `pridejPrvekDoKontejneru`: Přidá novou komponentu do určeného kontejneru v GUI.
-*   `seznamJmenTlacitek`: Shromáždí jména všech tlačítek v GUI struktuře.
-*   `zmenTextKomponenty`: Změní textovou hodnotu komponenty typu "TextovePole" v GUI.
-*   `seznamVsechNazvu`: Shromáždí názvy všech komponent v GUI struktuře.
-*   `odstranKomponentyPodleNazvu`: Odstraní komponenty se zadanými názvy z GUI.
-*   `seznamVsechTlacitek`: Shromáždí všechny komponenty typu "Tlacitko" z GUI.
-*   `odstranVsechnaTlacitka`: Odstraní všechny komponenty typu "Tlacitko" z GUI.
-*   `vytiskniCestu`: Najde a vytiskne hierarchickou cestu ke komponentě v GUI.
-*   `odstranKomponentuZKontejneruNaIndexu`: Odstraní komponentu z kontejneru na indexu v GUI.
-*   `spocitejVyskytKomponent`: Spočítá celkový počet textových polí, tlačítek a kontejnerů v GUI.
-*   `pridejKomponentuDoKontejneruNaIndexu`: Přidá novou komponentu do určeného kontejneru na specifický index v GUI.
+*   `spocitejTlacitka`: Counts the total number of buttons in a GUI structure.
+*   `pridejPrvekDoKontejneru`: Adds a new component to a specified container in the GUI.
+*   `seznamJmenTlacitek`: Collects the names of all buttons in a GUI structure.
+*   `zmenTextKomponenty`: Changes the text value of a component of type "TextovePole" in the GUI.
+*   `seznamVsechNazvu`: Collects the names of all components in a GUI structure.
+*   `odstranKomponentyPodleNazvu`: Removes components with specified names from the GUI.
+*   `seznamVsechTlacitek`: Collects all components of type "Tlacitko" from the GUI.
+*   `odstranVsechnaTlacitka`: Removes all components of type "Tlacitko" from the GUI.
+*   `vytiskniCestu`: Finds and prints the hierarchical path to a component in the GUI.
+*   `odstranKomponentuZKontejneruNaIndexu`: Removes a component from a container at an index in the GUI.
+*   `spocitejVyskytKomponent`: Counts the total number of text fields, buttons, and containers in the GUI.
+*   `pridejKomponentuDoKontejneruNaIndexu`: Adds a new component to a specified container at a specific index in the GUI.
 
-## Soubory
+## Files
 
-*   `GUIStruktury.hs`: Zdrojový kód všech funkcí a definice datového typu `PrvekGUI`.
+*   `GUIStruktury.hs`: Source code for all functions and the definition of the `PrvekGUI` data type.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují nástroje pro programovou manipulaci a analýzu GUI struktur.
+These functions provide tools for programmatically manipulating and analyzing GUI structures.

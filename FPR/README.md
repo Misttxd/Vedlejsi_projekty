@@ -1,12 +1,12 @@
-# Funkcionální Programování (FPR)
+# Functional Programming (FPR)
 
-Tato složka obsahuje sady cvičení řešených v čistě funkcionálním jazyce **Haskell**. Soubory jsou určeny k řešení běžných problémů a algoritmů zavedením principů funkčního programovacího kódu.
+This folder contains sets of exercises solved in the purely functional language **Haskell**. The files address common problems and algorithms by applying functional programming principles.
 
-## Obsah
+## Contents
 
-- **AlgoritmyRazeni**: Implementace základních a pokročilých klasických řadících algoritmů.
-- **GUIStruktury**: Ukázky na zavedení vlastních jednoduchých datových struktur nebo typů pro účely GUI vizualizace či zpracování.
-- **MatematickeFunkce**: Řešení matematických rovnic a matematických posloupností na bázi funkčního zápisu.
-- **OperaceSBludistem**: Modely hledání cest (path-finding) bludišti textové formy pomocí rekurze a seznamů.
-- **TextoveOperace**: Aplikování parserů, nahrazování složitých textových struktur a analýza řetězců (strings).
-- **ZákladníOperaceSeznamu**: Úvod a první kroky pro operace jako zpracování front, mapování (map), fitrování (filter) a skládání (fold).
+- **AlgoritmyRazeni**: Implementations of basic and advanced classic sorting algorithms.
+- **GUIStruktury**: Examples introducing custom simple data structures or types for GUI visualization or processing.
+- **MatematickeFunkce**: Solving mathematical equations and sequences using functional notation.
+- **OperaceSBludistem**: Path-finding models for text mazes using recursion and lists.
+- **TextoveOperace**: Applying parsers, replacing complex text structures, and analyzing strings.
+- **ZákladníOperaceSeznamu**: An introduction and first steps in operations such as queue processing, mapping (map), filtering (filter), and folding (fold).

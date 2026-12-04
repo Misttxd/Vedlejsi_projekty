@@ -1,14 +1,14 @@
-# Moduly a knihovna pro ukládání dat
+# Modules and Data Storage Library
 
-Domácí úkol odděluje část práce s mapami a skóre do samostatné knihovny.
+The homework separates some map and score handling into a standalone library.
 
-## Obsah
+## Contents
 
-- **RHYTM_GAME**: hlavní JavaFX rytmická hra.
-- **mapManagement**: samostatná knihovna pro práci s mapami a skóre.
+- **RHYTM_GAME**: The main JavaFX rhythm game.
+- **mapManagement**: A standalone library for working with maps and scores.
 
-## Funkce
+## Features
 
-- **Více Maven projektů**: hra a knihovna jsou oddělené.
-- **Mapy a skóre**: modely `MapInfo`, `Score` a repository jsou přesunuté do knihovny.
-- **Opětovné použití kódu**: herní projekt může využívat samostatný mapovací modul.
+- **Multiple Maven projects**: The game and library are separate.
+- **Maps and scores**: The `MapInfo`, `Score` models and repository are moved to the library.
+- **Code reuse**: The game project can use a separate mapping module.

@@ -1,8 +1,8 @@
-# HTTP API aplikace
+# HTTP API Application
 
-Tato aplikace demonstruje práci s HTTP protokolem v mobilním/webovém rozhraní pomocí Ionic komponent.
+This application demonstrates working with the HTTP protocol in a mobile/web interface using Ionic components.
 
-## Popis funkčnosti
-- **Získání kódu**: Odesílá GET požadavek na zadanou URL s parametry `user` a `timestamp`. Přijatý base64 token je následně dekódován.
-- **Odeslání kódu**: Odesílá POST požadavek s hlavičkou `Authorization: Bearer <token>` a zobrazuje finální zprávu od serveru.
-- **Vtipeček**: Automaticky načítá a zobrazuje náhodný vtip z externího API při spuštění.
+## Functionality Description
+- **Getting a code**: Sends a GET request to a specified URL with the parameters `user` and `timestamp`. The received base64 token is then decoded.
+- **Sending a code**: Sends a POST request with the header `Authorization: Bearer <token>` and displays the final message from the server.
+- **Joke**: Automatically loads and displays a random joke from an external API on startup.

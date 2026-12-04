@@ -1,9 +1,9 @@
-# Binární Vyhledávání
+# Binary Search
 
-Jednoduchá implementace algoritmu binárního vyhledávání v C++.
+A simple implementation of the binary search algorithm in C++.
 
-## Funkce
-- Načte datovou sadu a seznam čísel k vyhledání z textových souborů.
-- Seřadí datovou sadu.
-- Provede binární vyhledávání pro každé hledané číslo.
-- Vypíše 'T' (True) pokud je nalezeno, 'F' (False) jinak.
+## Features
+- Loads a dataset and a list of numbers to search for from text files.
+- Sorts the dataset.
+- Performs binary search for each requested number.
+- Prints 'T' (True) if found, 'F' (False) otherwise.

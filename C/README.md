@@ -1,24 +1,24 @@
-﻿# Jazyk C
+﻿# The C Language
 
-Sbírka projektů demonstrujících klíčové koncepty procedurálního programování v jazyce C.
+A collection of projects demonstrating key concepts of procedural programming in C.
 
-## Obsah
+## Contents
 
-### Základy a Nastavení
-- **Nastavení prostředí**: Úvodní "Hello World" a konfigurace kompilátoru.
-- **Cykly a podmínky**: Řízení toku programu.
+### Basics and Setup
+- **Environment setup**: An introductory "Hello World" and compiler configuration.
+- **Loops and conditions**: Program flow control.
 
-### Paměť a Ukazatele
-- **Ukazatele**: Práce s adresami, aritmetika ukazatelů.
-- **Dynamická alokace paměti**: Správa paměti na haldě.
+### Memory and Pointers
+- **Pointers**: Working with addresses and pointer arithmetic.
+- **Dynamic memory allocation**: Managing memory on the heap.
 
-### Strukturovaná Data
-- **Struktury**: Definice vlastních datových typů.
-- **Práce s textem**: Manipulace s C-stringy a knihovna string.h.
+### Structured Data
+- **Structures**: Defining custom data types.
+- **Text processing**: Manipulating C strings and the string.h library.
 
-### Funkce a Modularita
-- Deklarace a definice funkcí, rozdělení kódu do modulů.
+### Functions and Modularity
+- Function declarations and definitions, splitting code into modules.
 
-### Práce se Soubory
-- **Textová práce se soubory**: Čtení a zápis textových dat (open, printf, scanf).
-- **Projekt**: Komplexnější aplikace (např. CSV editor) spojující výše uvedené koncepty.
+### Working with Files
+- **Text file operations**: Reading and writing text data (open, printf, scanf).
+- **Project**: A more complex application (e.g. a CSV editor) combining the concepts above.

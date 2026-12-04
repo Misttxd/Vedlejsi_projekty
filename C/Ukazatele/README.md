@@ -1,23 +1,23 @@
-# Projekt 4: Generátor histogramu
+# Project 4: Histogram Generator
 
-Tento program v jazyce C generuje a vypisuje textový histogram na základě zadaných dat. Program je schopen generovat horizontální i vertikální histogram.
+This C program generates and prints a text histogram based on the provided data. The program can generate both horizontal and vertical histograms.
 
-## Použití
+## Usage
 
-Program je interaktivní a očekává sérii vstupů:
-1.  **Orientace:** Znak `h` pro horizontální nebo `v` pro vertikální.
-2.  **Parametry:** Dvě celá čísla `n` a `m`, kde `n` je počet hodnot, které se budou zpracovávat, a `m` je počáteční hodnota prvního sloupce histogramu.
-3.  **Data:** `n` celočíselných hodnot, každá na novém řádku nebo oddělená mezerou.
+The program is interactive and expects a sequence of inputs:
+1.  **Orientation:** The character `h` for horizontal or `v` for vertical.
+2.  **Parameters:** Two integers `n` and `m`, where `n` is the number of values to process and `m` is the starting value of the first histogram column.
+3.  **Data:** `n` integer values, each on a new line or separated by spaces.
 
-### Kompilace
+### Compilation
 ```sh
 gcc cv4.c -o histogram
 ```
 
-### Spuštění
-Vstupní data je nejlepší předat programu pomocí přesměrování ze souboru nebo pomocí `echo` s formátováním pro nové řádky.
+### Running
+The best way to provide input data is through file redirection or using `echo` with newline formatting.
 
-**Příklad pro horizontální histogram:**
+**Example for a horizontal histogram:**
 ```sh
 # Vytvoření souboru s daty
 echo -e "h\n5 10\n10\n11\n10\n12\n20" > data.txt
@@ -26,8 +26,8 @@ echo -e "h\n5 10\n10\n11\n10\n12\n20" > data.txt
 ./histogram < data.txt
 ```
 
-### Příklad výstupu
-Pro výše uvedená data program vygeneruje následující horizontální histogram:
+### Example Output
+For the data above, the program generates the following horizontal histogram:
 ```
 10 ##
 11 #

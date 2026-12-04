@@ -1,20 +1,20 @@
-# Phaser hra
+# Phaser Game
 
-Jednoduchá 2D arkádová hra ve Phaser 3 s tilemapou, sbíráním předmětu, nepřítelem a PWA podporou.
+A simple 2D arcade game in Phaser 3 with a tilemap, item collection, an enemy, and PWA support.
 
-## Popis funkčnosti
-- Hráč se pohybuje pomocí klávesnice nebo kliknutím/tapnutím na cílové místo.
-- Předmět se po sebrání přesune na nové náhodné místo.
-- Nepřítel se pohybuje po mapě a při kontaktu vynuluje skóre.
-- Hra ukládá nejlepší skóre do lokální paměti prohlížeče.
-- Service worker a manifest umožňují offline režim a instalaci jako PWA.
+## Functionality Description
+- The player moves using the keyboard or by clicking/tapping the target location.
+- After being collected, the item moves to a new random location.
+- The enemy moves around the map and resets the score on contact.
+- The game saves the best score to the browser's local storage.
+- A service worker and manifest enable offline mode and installation as a PWA.
 
-## Spuštění
+## Running
 
-Hru je vhodné spustit přes lokální webový server, aby fungoval service worker.
+The game should be run through a local web server so that the service worker works.
 
 ```bash
 python -m http.server 8000
 ```
 
-Potom otevřít `http://localhost:8000`.
+Then open `http://localhost:8000`.

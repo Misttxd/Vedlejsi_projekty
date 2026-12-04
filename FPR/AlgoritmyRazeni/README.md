@@ -1,15 +1,15 @@
-# Projekt FPR: Algoritmy řazení
+# FPR Project: Sorting Algorithms
 
-Tento projekt obsahuje kolekci algoritmů řazení implementovaných v Haskellu.
+This project contains a collection of sorting algorithms implemented in Haskell.
 
-## Funkcionalita
+## Functionality
 
-*   `rychleRazeni`: Implementace algoritmu rychlého řazení (Quicksort).
+*   `rychleRazeni`: An implementation of the Quicksort algorithm.
 
-## Soubory
+## Files
 
-*   `AlgoritmyRazeni.hs`: Zdrojový kód všech algoritmů.
+*   `AlgoritmyRazeni.hs`: Source code for all algorithms.
 
-## Použití
+## Usage
 
-Tyto funkce poskytují nástroje pro efektivní řazení seznamů.
+These functions provide tools for efficiently sorting lists.

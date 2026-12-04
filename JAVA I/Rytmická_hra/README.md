@@ -1,28 +1,28 @@
-# Rytmická hra (Rhythm Game)
+# Rhythm Game (Rhythm Game)
 
-Semestrální projekt v jazyce Java zaměřený na interaktivní hudební hru inspirovanou populárními rytmickými hrami (např. Guitar Hero nebo osu!mania).
+A semester project in Java focused on an interactive music game inspired by popular rhythm games (e.g. Guitar Hero or osu!mania).
 
-## Popis
-Aplikace je vytvořena v JavaFX a umožňuje uživateli hrát skladby trefováním padajících not do rytmu přehrávané hudby. Přesnost stisknutí kláves je měřena a hodnocena. Hra podporuje správu uživatelských profilů a ukládání historických výsledků (skóre, přesnost, datum) do lokální H2 databáze.
+## Description
+The application is built in JavaFX and allows the user to play songs by hitting falling notes to the rhythm of the music. The accuracy of keystrokes is measured and rated. The game supports user profile management and saving historical results (score, accuracy, date) to a local H2 database.
 
-## Přehled funkcí
-- **Herní engine v reálném čase**: Přehrávání hudebního doprovodu a synchronizovaný pád not podle herní mapy.
-- **Detekce přesnosti**: Hodnocení úhozů (Perfect, Great, Good, Miss) podle časové odchylky.
-- **Správa hráčů a profilů**: Možnost registrace a přepínání uživatelů.
-- **Tabulka skóre (Leaderboard)**: Žebříček nejlepších výsledků načítaný z databáze.
-- **Ukládání dat**: Integrovaná perzistentní H2 databáze běžící v embedded režimu.
+## Feature Overview
+- **Real-time game engine**: Music playback and synchronized falling notes based on a game map.
+- **Accuracy detection**: Rating keystrokes (Perfect, Great, Good, Miss) based on timing deviation.
+- **Player and profile management**: Registration and user switching.
+- **Score table (Leaderboard)**: A ranking of the best results loaded from the database.
+- **Data storage**: An integrated persistent H2 database running in embedded mode.
 
-## Spuštění a sestavení
+## Running and Building
 
-Pro spuštění a sestavení hry je vyžadován **Maven** a **Java JDK 17** (nebo novější).
+**Maven** and **Java JDK 17** (or newer) are required to run and build the game.
 
-### Spuštění hry v dev režimu:
+### Running the game in dev mode:
 ```bash
 mvn clean javafx:run
 ```
 
-### Sestavení redistribuovatelného balíčku (JAR):
+### Building a redistributable package (JAR):
 ```bash
 mvn clean package
 ```
-Výsledný zkompilovaný JAR soubor se závislostmi naleznete v adresáři `target/`.
+The resulting compiled JAR file with dependencies can be found in the `target/` directory.

@@ -1,30 +1,30 @@
-# Projekt 3: Kreslení s `drawing.h`
+# Project 3: Drawing with `drawing.h`
 
-Program v jazyce C, který využívá externí grafickou knihovnu `drawing.h` k vykreslování různých scén, včetně květin, louky a jednoduché animace.
+A C program that uses the external graphics library `drawing.h` to draw various scenes, including flowers, a meadow, and a simple animation.
 
-## Funkcionalita
+## Functionality
 
-Program na základě číselného vstupu od uživatele (0-4) volá různé funkce pro kreslení:
--   Přerušovaná čára
--   Schody
--   Kompozice květin
--   Louka s květinami
--   Jednoduchá animace
+The program calls various drawing functions based on numeric user input (0-4):
+-   Dashed line
+-   Stairs
+-   Flower arrangement
+-   Meadow with flowers
+-   Simple animation
 
-## Použití
+## Usage
 
-### Závislosti
-Tento projekt vyžaduje ke kompilaci hlavičkový soubor `drawing.h` a jeho odpovídající implementaci (např. `drawing.c` nebo zkompilovanou knihovnu). Tyto soubory nejsou součástí tohoto repozitáře.
+### Dependencies
+This project requires the `drawing.h` header file and its corresponding implementation (e.g. `drawing.c` or a compiled library) to compile. These files are not included in this repository.
 
-### Kompilace
-Pokud máte k dispozici soubor `drawing.c`, můžete projekt zkompilovat následujícím příkazem:
+### Compilation
+If you have the `drawing.c` file, you can compile the project using the following command:
 ```sh
 gcc Projekt3_BRU0098.c drawing.c -o projekt3
 ```
 
-### Spuštění
-Program po spuštění očekává na vstupu jedno číslo (0-4), které určí, jaká scéna se má vykreslit.
+### Running
+After starting, the program expects a single number (0-4) as input to determine which scene to draw.
 ```sh
 echo "2" | ./projekt3
 ```
-Tento příklad by zavolal funkci pro vykreslení kompozice květin.
+This example would call the function for drawing a flower arrangement.

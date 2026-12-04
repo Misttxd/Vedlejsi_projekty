@@ -1,24 +1,24 @@
-# Projekt CUDA 1: Redukce barev obrazu
+# CUDA Project 1: Image Color Reduction
 
-Tento projekt demonstruje použití technologie CUDA s jednotnou pamětí pro zpracování obrazu. Hlavním účelem je redukce barevných složek (červené, zelené, modré) vstupního obrázku.
+This project demonstrates the use of CUDA technology with unified memory for image processing. Its main purpose is to reduce the color components (red, green, blue) of an input image.
 
-## Funkcionalita
+## Functionality
 
-Program načte obrázek (pomocí knihovny OpenCV) a provede na něm redukci barev. Uživatel může zadat faktory redukce pro červenou, zelenou a modrou složku. Zpracování obrazu probíhá na GPU pomocí CUDA jádra, což umožňuje paralelní zpracování pixelů.
+The program loads an image (using the OpenCV library) and applies color reduction. The user can specify reduction factors for the red, green, and blue components. Image processing takes place on the GPU using a CUDA kernel, allowing pixels to be processed in parallel.
 
-## Soubory
+## Files
 
-*   `main4_unm.cpp`: Hlavní aplikace, která načítá obrázky, připravuje data pro CUDA a zobrazuje výsledky. Zpracovává také argumenty příkazového řádku pro název souboru obrázku a faktory redukce barev.
-*   `cuda4_unm.cu`: Obsahuje CUDA jádro `kernel_redukce`, které provádí samotnou redukci barev na GPU.
-*   `cuda_img.h`: Definuje strukturu `CudaImg` pro předávání obrazových dat mezi CPU a GPU.
+*   `main4_unm.cpp`: The main application, which loads images, prepares data for CUDA, and displays results. It also processes command-line arguments for the image filename and color reduction factors.
+*   `cuda4_unm.cu`: Contains the CUDA kernel `kernel_redukce`, which performs the actual color reduction on the GPU.
+*   `cuda_img.h`: Defines the `CudaImg` structure for passing image data between the CPU and GPU.
 
-## Použití
+## Usage
 
-Program se spouští z příkazového řádku. Příklad:
+The program is run from the command line. Example:
 
 ```bash
 ./program_name <cesta_k_obrazku> [faktor_cervena] [faktor_zelena] [faktor_modra]
 ```
 
-*   `<cesta_k_obrazku>`: Cesta k vstupnímu obrázku.
-*   `[faktor_cervena]`, `[faktor_zelena]`, `[faktor_modra]`: Volitelné faktory redukce pro jednotlivé barevné složky (hodnoty mezi 0.0 a 1.0). Pokud nejsou zadány, redukce se neprovede.
+*   `<cesta_k_obrazku>`: The path to the input image.
+*   `[faktor_cervena]`, `[faktor_zelena]`, `[faktor_modra]`: Optional reduction factors for individual color components (values between 0.0 and 1.0). If omitted, no reduction is performed.

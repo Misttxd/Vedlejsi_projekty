@@ -1,10 +1,10 @@
-# Semestrální termíny
+# Semester Dates
 
-Aplikace pro sledování důležitých termínů v semestru.
+An application for tracking important dates during the semester.
 
-## Popis funkčnosti
-- Zobrazuje začátek a konec semestru s odpočtem v reálném čase.
-- Vizuálně rozlišuje termíny podle zbývajících dnů (zelená, oranžová, červená, šedá pro proběhlé termíny).
-- Obsahuje přepínač data pro simulaci průběhu semestru.
-- Ukazuje průběh semestru pomocí progress baru.
-- Upozorňuje uživatele pomocí toastu, pokud se blíží důležitá událost.
+## Functionality Description
+- Displays the start and end of the semester with a real-time countdown.
+- Visually distinguishes dates by the number of days remaining (green, orange, red, gray for past dates).
+- Includes a date switcher for simulating the progress of the semester.
+- Shows semester progress using a progress bar.
+- Notifies the user with a toast when an important event is approaching.

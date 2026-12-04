@@ -1,42 +1,42 @@
-# Projekt 6: Transformace textu
+# Project 6: Text Transformation
 
-Tento program v jazyce C provádí komplexní úpravy a formátování textových řetězců. Program načte počet řádků ke zpracování a poté pro každý řádek provede sérii transformací.
+This C program performs complex modifications and formatting of text strings. The program reads the number of lines to process and then applies a series of transformations to each line.
 
-## Pravidla transformace
+## Transformation Rules
 
-Pro každý vstupní řetězec program provede následující kroky:
-1.  **Oříznutí:** Odstraní všechny bílé znaky (mezery) na začátku a na konci řetězce.
-2.  **Zpracování slov:** Rozdělí řetězec na jednotlivá slova a každé slovo upraví:
-    *   Pokud slovo obsahuje alespoň jedno velké písmeno, změní se na formát "PrvníVelké" (první písmeno velké, zbytek malá).
-    *   Pokud slovo obsahuje pouze malá písmena, změní se celé na velká písmena.
-3.  **Odstranění duplicit:** V každém upraveném slově odstraní po sobě jdoucí duplicitní znaky (např. `HELO` z `HHEEELLOO`).
-4.  **Spojení:** Spojí upravená slova zpět do jednoho řetězce odděleného jednou mezerou.
-5.  **Statistika:** Vypíše statistiku porovnávající počet malých písmen, velkých písmen a mezer v původním a upraveném řetězci.
+The program performs the following steps for each input string:
+1.  **Trimming:** Removes all whitespace (spaces) at the beginning and end of the string.
+2.  **Word processing:** Splits the string into individual words and modifies each word:
+    *   If a word contains at least one uppercase letter, it is converted to "InitialCapital" format (first letter uppercase, the rest lowercase).
+    *   If a word contains only lowercase letters, the entire word is converted to uppercase.
+3.  **Duplicate removal:** Removes consecutive duplicate characters from each modified word (e.g. `HELO` from `HHEEELLOO`).
+4.  **Joining:** Joins the modified words back into a single string separated by single spaces.
+5.  **Statistics:** Prints statistics comparing the number of lowercase letters, uppercase letters, and spaces in the original and modified strings.
 
-## Použití
+## Usage
 
-### Kompilace
+### Compilation
 ```sh
 gcc Projekt6_BRU0098.c -o transform
 ```
 
-### Spuštění
-Program nejprve očekává číslo `n`, které udává, kolik řádků bude následovat. Vstup je možné předat pomocí souboru.
+### Running
+The program first expects a number `n` indicating how many lines will follow. Input can be supplied using a file.
 
-**Příklad:**
-Obsah souboru `data.txt`:
+**Example:**
+Contents of `data.txt`:
 ```
 2
    hheeelloo   wOOOrld   
   testing 123  
 ```
 
-Spuštění:
+Running:
 ```sh
 ./transform < data.txt
 ```
 
-### Příklad výstupu
+### Example Output
 ```
 HELO World
 lowercase: 13 -> 4

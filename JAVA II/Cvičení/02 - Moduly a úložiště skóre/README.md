@@ -1,16 +1,16 @@
-# Moduly a úložiště skóre
+# Modules and Score Storage
 
-Cvičení rozděluje původní JavaFX hru na více Maven modulů a odděluje API pro ukládání skóre od konkrétních implementací.
+The exercise splits the original JavaFX game into multiple Maven modules and separates the score storage API from specific implementations.
 
-## Obsah
+## Contents
 
-- **java2lab02v1**: upravená hra využívající `ScoreStorageInterface`.
-- **score-api**: společné rozhraní, model skóre a výjimka.
-- **db-store**: databázová implementace úložiště skóre.
-- **fsstore**: souborová implementace úložiště skóre.
+- **java2lab02v1**: A modified game using `ScoreStorageInterface`.
+- **score-api**: A shared interface, score model, and exception.
+- **db-store**: A database implementation of score storage.
+- **fsstore**: A file-based implementation of score storage.
 
-## Funkce
+## Features
 
-- **ServiceLoader**: výběr implementace úložiště bez přímého navázání hry na konkrétní třídu.
-- **Maven moduly**: oddělené projekty pro API, databázi, soubory a hru.
-- **Ukládání skóre**: podporuje více variant perzistence.
+- **ServiceLoader**: Selecting a storage implementation without directly coupling the game to a specific class.
+- **Maven modules**: Separate projects for the API, database, files, and game.
+- **Score storage**: Supports multiple persistence options.

@@ -1,9 +1,9 @@
-# Uživatelská rozhraní (URO)
+# User Interfaces (URO)
 
-Tato složka obsahuje projekty z předmětu URO zaměřené na tvorbu uživatelských rozhraní v různých technologiích. Jednotlivé projekty ukazují návrh obrazovek, práci s formuláři, stavem aplikace a základní interakcí uživatele.
+This folder contains projects from the URO course focused on creating user interfaces using various technologies. The individual projects demonstrate screen design, working with forms, application state, and basic user interaction.
 
-## Obsah:
-- **[Portfolio Landing Page (React)](./Bootstrap/README.md)** - Responzivní portfolio/landing page vytvořená v Reactu, TypeScriptu a Vite.
-- **[Task Manager (Python)](./Task%20Manager%20%28Python%29/README.md)** - Aplikace pro správu úkolů vytvořená v Pythonu pomocí knihovny `customtkinter`.
-- **[Task Manager (Qt)](./Task%20Manager%20%28Qt%29/README.md)** - Desktopová varianta správce úkolů vytvořená v C++ a Qt Widgets.
-- **URO_sketch.png** - Návrhový sketch/prototyp rozhraní.
+## Contents:
+- **[Portfolio Landing Page (React)](./Bootstrap/README.md)** - A responsive portfolio/landing page created in React, TypeScript, and Vite.
+- **[Task Manager (Python)](./Task%20Manager%20%28Python%29/README.md)** - A task management application created in Python using the `customtkinter` library.
+- **[Task Manager (Qt)](./Task%20Manager%20%28Qt%29/README.md)** - A desktop version of the task manager created in C++ and Qt Widgets.
+- **URO_sketch.png** - An interface design sketch/prototype.

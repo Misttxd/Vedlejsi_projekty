@@ -1,14 +1,14 @@
-# Práce s proměnnými v assembleru
+# Working with Variables in Assembly
 
-Tento projekt demonstruje základní práci s proměnnými v assembleru (NASM) ve spojení s jazykem C.
+This project demonstrates basic work with variables in assembly (NASM) combined with C.
 
-## Obsah
+## Contents
 
-- **`c-main.c`**: Hlavní C kód, který volá funkce z assembleru a tiskne výsledky.
-- **`asm-module.asm`**: Modul v assembleru, který obsahuje dvě funkce:
-    - `merge_and_extend`: Spojí dva `char` do jednoho `short` a rozšíří ho na `int`.
-    - `decode`: Dekóduje 4-bajtový `int` na textový řetězec.
+- **`c-main.c`**: The main C code, which calls assembly functions and prints the results.
+- **`asm-module.asm`**: An assembly module containing two functions:
+    - `merge_and_extend`: Combines two `char` values into a single `short` and extends it to `int`.
+    - `decode`: Decodes a 4-byte `int` into a text string.
 
-## Cíl
+## Goal
 
-Cílem projektu je ukázat, jak sdílet a manipulovat s proměnnými mezi C a assemblerem.
+The goal of the project is to show how to share and manipulate variables between C and assembly.
